@@ -6,17 +6,16 @@
   <title>FIPS Bulletin</title>
   <script src="https://binaries.webex.com/static-content-pipeline/webex-embedded-app/v1/webex-embedded-app-sdk.js" defer></script>
   <style>
-    :root { color-scheme: light; --bg:#f4f7fb; --ink:#07182D; --muted:#525E6C; --card:#fff; --line:#d7e0ec; --accent:#0A60FF; }
-    body.dark { color-scheme: dark; --bg:#07182D; --ink:#FFFFFF; --muted:#B4B9C0; --card:#0d2744; --line:#525E6C; --accent:#02C8FF; }
+    :root { color-scheme: dark; --bg:#07182D; --ink:#FFFFFF; --muted:#B4B9C0; --card:rgba(7,24,45,.88); --line:rgba(38,143,230,.45); --accent:#268FE6; }
     * { box-sizing: border-box; }
-    body { margin:0; font:16px/1.45 Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
-    header { padding:18px; background:radial-gradient(ellipse at 100% 0%, #FF9000 0%, transparent 28%), radial-gradient(ellipse at 100% 50%, #FF007F 0%, transparent 36%), radial-gradient(ellipse at 100% 100%, #0A60FF 0%, transparent 42%), radial-gradient(ellipse at 0% 100%, #02C8FF 0%, transparent 28%), #07182D; color:#fff; }
+    body { margin:0; font:16px/1.45 Segoe UI, sans-serif; background:#07182D url("first-slide-bg.png") right center / cover no-repeat fixed; color:var(--ink); }
+    header { padding:18px 18px 22px; background:#07182D url("first-slide-bg.png") right center / cover no-repeat; color:#fff; border-bottom:6px solid transparent; border-image:linear-gradient(90deg,#07182D 0%,#268FE6 28%,#9E50A7 52%,#ED3954 74%,#E26915 100%) 1; }
     h1 { margin:0; font-size:22px; }
     p { margin:8px 0 0; color:#B4B9C0; }
     main { max-width:820px; margin:0 auto; padding:18px; }
     .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
     a { color:var(--accent); }
-    button { border:0; border-radius:8px; background:#0A60FF; color:#fff; padding:10px 14px; font:inherit; cursor:pointer; }
+    button { border:0; border-radius:8px; background:#268FE6; color:#fff; padding:10px 14px; font:inherit; cursor:pointer; }
     .quiet { color:var(--muted); font-size:14px; }
   </style>
 </head>
