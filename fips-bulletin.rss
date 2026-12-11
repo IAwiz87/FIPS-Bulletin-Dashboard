@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>FIPS Bulletin</title>
+    <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
+    <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
+    
+  </channel>
+</rss>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIPS Bulletin</title>
+  <style>
+    :root { color-scheme: light; --bg:#f4f7fb; --ink:#172033; --muted:#5c6b82; --card:#fff; --line:#d7e0ec; --accent:#0b5cab; --new:#0f7b4c; --updated:#8a5a00; --removed:#9b2c2c; }
+    body.dark { color-scheme: dark; --bg:#101820; --ink:#e7eef8; --muted:#a9b7c9; --card:#1b2733; --line:#314153; --accent:#8ec5ff; --new:#7dcea0; --updated:#f0c36a; --removed:#f0a0a0; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.45 Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+    header { position:sticky; top:0; z-index:2; display:flex; gap:16px; align-items:center; justify-content:space-between; padding:14px 22px; background:#0d3b66; color:#fff; }
+    header a, header button { color:#fff; }
+    h1 { margin:0; font-size:22px; }
+    .sub { color:#d5e6f7; font-size:13px; }
+    .tools { display:flex; gap:8px; flex-wrap:wrap; }
+    button, .tools a { border:1px solid rgba(255,255,255,.35); background:transparent; border-radius:6px; padding:6px 10px; text-decoration:none; cursor:pointer; }
+    main { max-width:1100px; margin:0 auto; padding:18px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:8px 0 18px; }
+    .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; text-decoration:none; color:inherit; }
+    .card strong { display:block; font-size:28px; }
+    .card span { color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:8px 16px 16px; margin:0 0 14px; }
+    details { border-top:1px solid var(--line); padding:8px 0; }
+    summary { cursor:pointer; font-weight:600; }
+    summary em { font-style:normal; color:var(--muted); font-weight:500; }
+    ul { margin:8px 0 0; padding-left:18px; }
+    li { margin:6px 0; }
+    a { color:var(--accent); }
+    .kind { display:inline-block; min-width:64px; font-size:12px; text-transform:uppercase; letter-spacing:.03em; }
+    .new .kind { color:var(--new); } .updated .kind { color:var(--updated); } .removed .kind { color:var(--removed); }
+    .tier { display:inline-block; margin-right:6px; padding:1px 6px; border-radius:999px; background:#e8f1fb; color:#0d3b66; font-size:12px; }
+    body.dark .tier { background:#24384c; color:#d5e6f7; }
+    .detail, .quiet, .src { color:var(--muted); }
+    .src { margin-right:6px; }
+    time { color:var(--muted); margin-right:6px; }
+    footer { max-width:1100px; margin:0 auto 28px; padding:0 18px; color:var(--muted); font-size:13px; }
+    dialog { border:0; border-radius:12px; padding:18px 20px; max-width:720px; width:calc(100% - 32px); background:var(--card); color:var(--ink); }
+    dialog::backdrop { background:rgba(0,0,0,.45); }
+    dialog li { margin:8px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>FIPS Bulletin</h1>
+      <div class="sub">Last run: 2026-12-11 09:50 ET</div>
+    </div>
+    <div class="tools">
+      <button type="button" id="theme">Dark mode</button>
+      <button type="button" id="sources">Source list</button>
+      <a href="fips-bulletin.rss">RSS</a>
+      <button type="button" id="copy">Copy RSS URL</button>
+    </div>
+  </header>
+  <main>
+    <div class="cards"><a class="card" href="#sec-cmvp-news"><strong>0</strong><span>CMVP News</span></a><a class="card" href="#sec-standards"><strong>0</strong><span>Standards</span></a><a class="card" href="#sec-publications"><strong>0</strong><span>Publications</span></a><a class="card" href="#sec-modules"><strong>0</strong><span>Modules</span></a></div>
+    <section id="sec-cmvp-news"><h2>CMVP News</h2><details><summary>FIPS 140-3 IG Announcements <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details><details><summary>CMVP Programmatic Transitions <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details><details><summary>Entropy Validation Announcements <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details></section><section id="sec-standards"><h2>Standards</h2><details><summary>FIPS 140-3 Standards <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details><details><summary>CAVP <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details></section><section id="sec-publications"><h2>Publications</h2><details><summary>NIST Drafts Open for Comment <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details><details><summary>Recent Cryptographic Publications <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details></section><section id="sec-modules"><h2>Modules</h2><details><summary>Modules In Process <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details><details><summary>Implementation Under Test <em>0 changes</em></summary><p class="quiet">No content change published. The last good snapshot was kept.</p></details></section>
+    
+    <section id="sec-history"><h2>Change history</h2><ul><li class="quiet">No change history yet.</li></ul></section>
+  </main>
+  <footer>FIPS Bulletin checks public NIST CMVP and cryptographic publication sources on weekdays. A failed collection is not shown as a removal. Confirm the official NIST page before changing a validation claim.</footer>
+  <dialog id="source-dialog"><h2>Monitored sources</h2><ul><li><strong>CMVP News</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-3-ig-announcements">FIPS 140-3 IG Announcements</a></li><li><strong>CMVP News</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/programmatic-transitions">CMVP Programmatic Transitions</a></li><li><strong>CMVP News</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/entropy-validations/announcements-1">Entropy Validation Announcements</a></li><li><strong>Standards</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-3-standards">FIPS 140-3 Standards</a></li><li><strong>Standards</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program">CAVP</a></li><li><strong>Publications</strong> Â· <a href="https://csrc.nist.gov/CSRC/media/feeds/pubs/drafts-open-for-comment.json">NIST Drafts Open for Comment</a></li><li><strong>Publications</strong> Â· <a href="https://csrc.nist.gov/publications/search?keywords=cryptographic&amp;sortBy=releasedate%20DESC&amp;ipp=25">Recent Cryptographic Publications</a></li><li><strong>Modules</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list">Modules In Process</a></li><li><strong>Modules</strong> Â· <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list">Implementation Under Test</a></li></ul><form method="dialog"><button>Close</button></form></dialog>
+  <script>
+    const body = document.body;
+    const saved = localStorage.getItem("fips-bulletin-theme");
+    if (saved === "dark") body.classList.add("dark");
+    document.getElementById("theme").addEventListener("click", function () {
+      body.classList.toggle("dark");
+      localStorage.setItem("fips-bulletin-theme", body.classList.contains("dark") ? "dark" : "light");
+    });
+    document.getElementById("sources").addEventListener("click", function () { document.getElementById("source-dialog").showModal(); });
+    document.getElementById("copy").addEventListener("click", function () {
+      const url = new URL("fips-bulletin.rss", window.location.href).href;
+      navigator.clipboard.writeText(url);
+      this.textContent = "RSS URL copied";
+    });
+  </script>
+</body>
+</html>
