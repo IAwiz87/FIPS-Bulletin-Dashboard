@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FIPS Bulletin</title>
   <style>
-    :root { color-scheme: light; --bg:#f4f7fb; --ink:#172033; --muted:#5c6b82; --card:#fff; --line:#d7e0ec; --accent:#0b5cab; --new:#0f7b4c; --updated:#8a5a00; --removed:#9b2c2c; }
-    body.dark { color-scheme: dark; --bg:#101820; --ink:#e7eef8; --muted:#a9b7c9; --card:#1b2733; --line:#314153; --accent:#8ec5ff; --new:#7dcea0; --updated:#f0c36a; --removed:#f0a0a0; }
+    :root { color-scheme: light; --bg:#f4f7fb; --ink:#07182D; --muted:#525E6C; --card:#fff; --line:#d7e0ec; --accent:#0A60FF; --new:#02C8FF; --updated:#FF9000; --removed:#FF007F; }
+    body.dark { color-scheme: dark; --bg:#07182D; --ink:#FFFFFF; --muted:#B4B9C0; --card:#0d2744; --line:#525E6C; --accent:#02C8FF; --new:#02C8FF; --updated:#FF9000; --removed:#FF007F; }
     * { box-sizing: border-box; }
     body { margin:0; font:16px/1.45 Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
-    header { position:sticky; top:0; z-index:2; display:flex; gap:16px; align-items:center; justify-content:space-between; padding:14px 22px; background:#0d3b66; color:#fff; }
+    header { position:sticky; top:0; z-index:2; display:flex; gap:16px; align-items:center; justify-content:space-between; padding:14px 22px; background:radial-gradient(ellipse at 100% 0%, #FF9000 0%, transparent 28%), radial-gradient(ellipse at 100% 50%, #FF007F 0%, transparent 36%), radial-gradient(ellipse at 100% 100%, #0A60FF 0%, transparent 42%), radial-gradient(ellipse at 0% 100%, #02C8FF 0%, transparent 28%), #07182D; color:#fff; }
     header a, header button { color:#fff; }
     h1 { margin:0; font-size:22px; }
-    .sub { color:#d5e6f7; font-size:13px; }
+    .sub { color:#B4B9C0; font-size:13px; }
     .tools { display:flex; gap:8px; flex-wrap:wrap; }
     button, .tools a { border:1px solid rgba(255,255,255,.35); background:transparent; border-radius:6px; padding:6px 10px; text-decoration:none; cursor:pointer; }
     main { max-width:1100px; margin:0 auto; padding:18px; }
@@ -29,8 +29,8 @@
     a { color:var(--accent); }
     .kind { display:inline-block; min-width:64px; font-size:12px; text-transform:uppercase; letter-spacing:.03em; }
     .new .kind { color:var(--new); } .updated .kind { color:var(--updated); } .removed .kind { color:var(--removed); }
-    .tier { display:inline-block; margin-right:6px; padding:1px 6px; border-radius:999px; background:#e8f1fb; color:#0d3b66; font-size:12px; }
-    body.dark .tier { background:#24384c; color:#d5e6f7; }
+    .tier { display:inline-block; margin-right:6px; padding:1px 6px; border-radius:999px; background:#e8f4ff; color:#07182D; font-size:12px; }
+    body.dark .tier { background:#0d2744; color:#02C8FF; }
     .detail, .quiet, .src { color:var(--muted); }
     .src { margin-right:6px; }
     time { color:var(--muted); margin-right:6px; }
