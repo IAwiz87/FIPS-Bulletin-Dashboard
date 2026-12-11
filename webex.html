@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIPS Bulletin</title>
+  <script src="https://binaries.webex.com/static-content-pipeline/webex-embedded-app/v1/webex-embedded-app-sdk.js" defer></script>
+  <style>
+    :root { color-scheme: light; --bg:#f4f7fb; --ink:#172033; --muted:#5c6b82; --card:#fff; --line:#d7e0ec; --accent:#0b5cab; }
+    body.dark { color-scheme: dark; --bg:#101820; --ink:#e7eef8; --muted:#a9b7c9; --card:#1b2733; --line:#314153; --accent:#8ec5ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.45 Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+    header { padding:14px 18px; background:#0d3b66; color:#fff; }
+    h1 { margin:0; font-size:22px; }
+    p { margin:8px 0 0; color:#d5e6f7; }
+    main { max-width:820px; margin:0 auto; padding:18px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+    a { color:var(--accent); }
+    button { border:0; border-radius:8px; background:#0b5cab; color:#fff; padding:10px 14px; font:inherit; cursor:pointer; }
+    .quiet { color:var(--muted); font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FIPS Bulletin</h1>
+    <p>Weekday FIPS, CMVP, IETF, and Cisco product updates.</p>
+  </header>
+  <main>
+    <section class="card">
+      <p>Open the live dashboard, or add it as a tab in this Webex space.</p>
+      <p><a href="https://iawiz87.github.io/FIPS-Bulletin-Dashboard/">Open the dashboard</a></p>
+      <p><button type="button" id="share">Add dashboard to this space</button></p>
+      <p class="quiet" id="status">Preparing the Webex app.</p>
+    </section>
+  </main>
+  <script>
+    const dashboard = "https://iawiz87.github.io/FIPS-Bulletin-Dashboard/";
+    const status = document.getElementById("status");
+    const button = document.getElementById("share");
+    function setStatus(text) { status.textContent = text; }
+    button.addEventListener("click", function () {
+      if (!window.Webex || !window.Webex.Application) {
+        window.open(dashboard, "_blank", "noopener");
+        setStatus("Opened the dashboard in a browser. Webex app controls are only available inside Webex.");
+        return;
+      }
+      const app = new window.Webex.Application();
+      app.onReady().then(function () {
+        return app.setShareUrl(dashboard, dashboard, "FIPS Bulletin");
+      }).then(function () {
+        setStatus("Dashboard is ready. Use Add to tab in Webex.");
+      }).catch(function () {
+        setStatus("Webex could not add the tab. Open the dashboard link instead.");
+      });
+    });
+    window.addEventListener("load", function () {
+      if (!window.Webex || !window.Webex.Application) {
+        setStatus("This page is ready. Inside a Webex space, use Add dashboard to this space.");
+        return;
+      }
+      const app = new window.Webex.Application();
+      app.onReady().then(function () {
+        if (app.theme === "DARK") document.body.classList.add("dark");
+        return app.setShareUrl(dashboard, dashboard, "FIPS Bulletin");
+      }).then(function () {
+        setStatus("Dashboard is ready. Use Add to tab in this space.");
+      }).catch(function () {
+        setStatus("The bulletin page loaded. Use the dashboard link if the space tab is not offered.");
+      });
+    });
+  </script>
+</body>
+</html>
