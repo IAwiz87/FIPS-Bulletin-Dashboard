@@ -4,6 +4,76 @@
     <title>FIPS Bulletin</title>
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
-    
+        <item>
+      <title>new: Red Hat Enterprise Linux 10 Kernel Cryptographic Module entered Pending Review</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">0450b73d1e7b0b7eebd68a6b4f190ad1e694e3b9e23882bf0f21b25f2d617440</guid>
+      <description>Modules In Process Left Implementation Under Test on 2026-12-10 and entered Modules in Process as Pending Review (12/10/2026).</description>
+    </item>    <item>
+      <title>new: WaveLogic 6 Extreme Encryption Modem entered Pending Review</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">494055eed6116a6a72f42efef5a538f518efda156357518ef9eea45096a04829</guid>
+      <description>Modules In Process Left Implementation Under Test on 2026-12-10 and entered Modules in Process as Pending Review (12/10/2026).</description>
+    </item>    <item>
+      <title>new: Certificate 5612 BoringCrypto, Bluebird Inc., Software, 12/10/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">1220312e411e3e763dd2ee6ba8636b82ee501fe4cc257592d3717a978bd9b196</guid>
+      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10. Validated-module count moved from 775 to 778.</description>
+    </item>    <item>
+      <title>new: Certificate 5611 DataPatrol Cryptographic Module, Software, 12/10/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">04826a7225eefe771d9c0f8ad15a48f83f7acf6738a09718eb61451c85564376</guid>
+      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10.</description>
+    </item>    <item>
+      <title>new: Certificate 5610 AudioCodes CM1 Cryptographic Module, Software, 12/09/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">c6b4f096723e65f5c8cb8fe896ec56feb4fcc9ca335e64206474d52194242df5</guid>
+      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10.</description>
+    </item>    <item>
+      <title>new: Forcepoint Network Security Platform appliances entered Implementation Under Test</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">c9918a58fe54234a3f901e6f75ff36c9c85ce4669f1487fc2c86e845a4b16473</guid>
+      <description>Implementation Under Test N2301, N2305, N2310, N3505, and N3510 Appliances were added on 2026-12-09.</description>
+    </item>    <item>
+      <title>new: Aquila1 DSP MACsec Cryptographic Module entered Pending Review</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">352d324ca6eaa61e80376aad3f1c3bb31a804f66a1cdd41b7f0e9636044ed635</guid>
+      <description>Modules In Process Left Implementation Under Test on 2026-12-09 and entered Modules in Process as Pending Review (12/9/2026).</description>
+    </item>    <item>
+      <title>new: Certificate 5609 Security Builder FIPS Module, Blackberry Limited, Software, 12/08/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">305882e7ee676e21f59981fa9fabad7bbf39cc5ec58df466b3813f2d53e55d2d</guid>
+      <description>Validated modules Left Modules in Process from Finalization. Validated-module count moved from 774 to 775.</description>
+    </item>    <item>
+      <title>new: Cisco 8808 Router with MACsec validated as certificate 5608</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">35fdc6df03a4f69b21b1ed024140e14f31d77eb6b8be6ec2d4585b97f847166f</guid>
+      <description>Validated modules Cisco Systems, Inc., Hardware, 12/07/2026. It left Modules in Process from Comment Resolution - CMVP (12/3/2026).</description>
+    </item>    <item>
+      <title>new: Certificate 5607 SAP SE Garden Linux 1877 Kernel Cryptographic Module, Software, 12/07/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">e56bda0fbf2167ff83da1323c491fff02f877e033b4aa3a0e514c785740515b9</guid>
+      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-08.</description>
+    </item>    <item>
+      <title>new: Certificate 5606 Qualcomm Inline Crypto Engine (NVMe), Hardware, 12/07/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
+      <guid isPermaLink="false">50272716b1b44961c4b6d87bb7f25482f4a8fac6cea5c08efba6465c43347778</guid>
+      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-08. Validated-module count moved from 771 to 774.</description>
+    </item>    <item>
+      <title>new: ISC Cryptographic Development Kit (CDK) entered Implementation Under Test</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">631b6869692791b14058160c1cbe9a6b0837407965a98aa3cfa998173084af5c</guid>
+      <description>Implementation Under Test Information Security Corporation, dated 12/7/2026.</description>
+    </item>    <item>
+      <title>updated: SP 800-185 Rev. 1 comment period closed December 7, 2026</title>
+      <link>https://csrc.nist.gov/publications/detail/sp/800-185/rev-1/draft</link>
+      <guid isPermaLink="false">6040c1b795624bb3be73d7926ebbf8032b15d7be268c8cf038a4aff5f52ac997</guid>
+      <description>Recent Cryptographic Publications First listed by the FIPS publication monitor on 2026-12-08. Confirm the official draft page before treating the comment close as final.</description>
+    </item>    <item>
+      <title>new: FortiGate-VM 7.6 entered Pending Review</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">2b6ce56255db95d8c0b4c5c04d04df6bd103e6c502ba982f01464c9e08df716a</guid>
+      <description>Modules In Process Left Implementation Under Test on 2026-12-07 and entered Modules in Process as Pending Review (12/7/2026).</description>
+    </item>
   </channel>
 </rss>
