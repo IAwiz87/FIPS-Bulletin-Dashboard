@@ -5,75 +5,100 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
-      <title>new: Red Hat Enterprise Linux 10 Kernel Cryptographic Module entered Pending Review</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">0450b73d1e7b0b7eebd68a6b4f190ad1e694e3b9e23882bf0f21b25f2d617440</guid>
-      <description>Modules In Process Left Implementation Under Test on 2026-12-10 and entered Modules in Process as Pending Review (12/10/2026).</description>
-    </item>    <item>
-      <title>new: WaveLogic 6 Extreme Encryption Modem entered Pending Review</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">494055eed6116a6a72f42efef5a538f518efda156357518ef9eea45096a04829</guid>
-      <description>Modules In Process Left Implementation Under Test on 2026-12-10 and entered Modules in Process as Pending Review (12/10/2026).</description>
-    </item>    <item>
-      <title>new: Certificate 5612 BoringCrypto, Bluebird Inc., Software, 12/10/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">1220312e411e3e763dd2ee6ba8636b82ee501fe4cc257592d3717a978bd9b196</guid>
-      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10. Validated-module count moved from 775 to 778.</description>
-    </item>    <item>
-      <title>new: Certificate 5611 DataPatrol Cryptographic Module, Software, 12/10/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">04826a7225eefe771d9c0f8ad15a48f83f7acf6738a09718eb61451c85564376</guid>
-      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10.</description>
-    </item>    <item>
-      <title>new: Certificate 5610 AudioCodes CM1 Cryptographic Module, Software, 12/09/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">c6b4f096723e65f5c8cb8fe896ec56feb4fcc9ca335e64206474d52194242df5</guid>
-      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-10.</description>
-    </item>    <item>
-      <title>new: Forcepoint Network Security Platform appliances entered Implementation Under Test</title>
+      <title>new: NVIDIA ConnectX-9 Cryptographic Subsystem | NVIDIA | FIPS 140-3 | 12/11/2026</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">c9918a58fe54234a3f901e6f75ff36c9c85ce4669f1487fc2c86e845a4b16473</guid>
-      <description>Implementation Under Test N2301, N2305, N2310, N3505, and N3510 Appliances were added on 2026-12-09.</description>
+      <guid isPermaLink="false">5fedf5977a9b6d498b818803315fad4e43887c6f33a9c6f490c4d309c6572825</guid>
+      <description>Implementation Under Test NVIDIA ConnectX-9 Cryptographic Subsystem | NVIDIA | FIPS 140-3 | 12/11/2026</description>
     </item>    <item>
-      <title>new: Aquila1 DSP MACsec Cryptographic Module entered Pending Review</title>
+      <title>removed: Solidigm™ P5430 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">352d324ca6eaa61e80376aad3f1c3bb31a804f66a1cdd41b7f0e9636044ed635</guid>
-      <description>Modules In Process Left Implementation Under Test on 2026-12-09 and entered Modules in Process as Pending Review (12/9/2026).</description>
+      <guid isPermaLink="false">1957dcc1bc88e44316dab86365be6f876f2d9831aadee7d7ba70fe9ce6832c6c</guid>
+      <description>Modules In Process Solidigm™ P5430 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
     </item>    <item>
-      <title>new: Certificate 5609 Security Builder FIPS Module, Blackberry Limited, Software, 12/08/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">305882e7ee676e21f59981fa9fabad7bbf39cc5ec58df466b3813f2d53e55d2d</guid>
-      <description>Validated modules Left Modules in Process from Finalization. Validated-module count moved from 774 to 775.</description>
-    </item>    <item>
-      <title>new: Cisco 8808 Router with MACsec validated as certificate 5608</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">35fdc6df03a4f69b21b1ed024140e14f31d77eb6b8be6ec2d4585b97f847166f</guid>
-      <description>Validated modules Cisco Systems, Inc., Hardware, 12/07/2026. It left Modules in Process from Comment Resolution - CMVP (12/3/2026).</description>
-    </item>    <item>
-      <title>new: Certificate 5607 SAP SE Garden Linux 1877 Kernel Cryptographic Module, Software, 12/07/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">e56bda0fbf2167ff83da1323c491fff02f877e033b4aa3a0e514c785740515b9</guid>
-      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-08.</description>
-    </item>    <item>
-      <title>new: Certificate 5606 Qualcomm Inline Crypto Engine (NVMe), Hardware, 12/07/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/validated-modules/search/all</link>
-      <guid isPermaLink="false">50272716b1b44961c4b6d87bb7f25482f4a8fac6cea5c08efba6465c43347778</guid>
-      <description>Validated modules CMVP site monitor added this certificate link on 2026-12-08. Validated-module count moved from 771 to 774.</description>
-    </item>    <item>
-      <title>new: ISC Cryptographic Development Kit (CDK) entered Implementation Under Test</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">631b6869692791b14058160c1cbe9a6b0837407965a98aa3cfa998173084af5c</guid>
-      <description>Implementation Under Test Information Security Corporation, dated 12/7/2026.</description>
-    </item>    <item>
-      <title>updated: SP 800-185 Rev. 1 comment period closed December 7, 2026</title>
-      <link>https://csrc.nist.gov/publications/detail/sp/800-185/rev-1/draft</link>
-      <guid isPermaLink="false">6040c1b795624bb3be73d7926ebbf8032b15d7be268c8cf038a4aff5f52ac997</guid>
-      <description>Recent Cryptographic Publications First listed by the FIPS publication monitor on 2026-12-08. Confirm the official draft page before treating the comment close as final.</description>
-    </item>    <item>
-      <title>new: FortiGate-VM 7.6 entered Pending Review</title>
+      <title>removed: Silvus Streamcaster Series Mesh 4k Radio | Silvus Technologies View Contacts | FIPS 140-3 | Finalization (11/25/2026)</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">2b6ce56255db95d8c0b4c5c04d04df6bd103e6c502ba982f01464c9e08df716a</guid>
-      <description>Modules In Process Left Implementation Under Test on 2026-12-07 and entered Modules in Process as Pending Review (12/7/2026).</description>
+      <guid isPermaLink="false">8b9a7da465da9f8315a25fc77dea08e8068612f9284a489f46b9f646d14d0819</guid>
+      <description>Modules In Process Silvus Streamcaster Series Mesh 4k Radio | Silvus Technologies View Contacts | FIPS 140-3 | Finalization (11/25/2026)</description>
+    </item>    <item>
+      <title>removed: Amazon Linux 2023 Kernel Cryptographic API | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/7/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">a80e780ae7814aa0c31f0e6ad29f18685a57976aee1196caa08425659ba87d2c</guid>
+      <description>Modules In Process Amazon Linux 2023 Kernel Cryptographic API | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/7/2026)</description>
+    </item>    <item>
+      <title>removed: Security Builder FIPS Java Module | Blackberry Limited View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">bc2e891abe14d79acc777c55b1f0fa34976666c959b24ed3325ebb5881768bd0</guid>
+      <description>Modules In Process Security Builder FIPS Java Module | Blackberry Limited View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
+    </item>    <item>
+      <title>removed: Solidigm™ P5336 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">b80fdc10e1ab5803df9aaaab4b1f5e422987d01c3bca71889db99d08f2736609</guid>
+      <description>Modules In Process Solidigm™ P5336 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
+    </item>    <item>
+      <title>removed: Cisco 8800 Series Routers without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (1/29/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">7d7ab60a29434e7e07169dd734f04f9d21b095e5f8d0361687732c5b4f5a44eb</guid>
+      <description>Modules In Process Cisco 8800 Series Routers without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (1/29/2026)</description>
+    </item>    <item>
+      <title>updated: Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series | Phison Electronics Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">d792565936595eb9bde67b7a2d83dd5833c62792bbad867d2c04d3a466efed59</guid>
+      <description>Modules In Process Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series | Phison Electronics Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: FortiGate 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">16b983a910c7855e477e985007ef7c5bd05e0599f963a00934a59e92faa9d766</guid>
+      <description>Modules In Process FortiGate 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">ca39eea3610eb82d17e2e5d683a7af10f91b5116e87947e8edc892890760ad73</guid>
+      <description>Modules In Process Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">c540f81c067d1337a9de5028a5a20c86b10661960e65dc47921c18c577425f49</guid>
+      <description>Modules In Process Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Dell BSAFE Crypto Module for C 3.1 | Dell Australia Pty Limited, BSAFE Product Team View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">00c2582a0daecc40a17ff2daba422f68d621031f33ab21bd34582762820c479c</guid>
+      <description>Modules In Process Dell BSAFE Crypto Module for C 3.1 | Dell Australia Pty Limited, BSAFE Product Team View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">45c81b770c5c4c95438fc17758d4216b5dddacfde51c7cd76caa91227b3713e2</guid>
+      <description>Modules In Process IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: FlashBlade Data Encryption Module | Pure Storage, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">c38bf92d112b7b76c09f9c91217d927c369a64fb86e26cb177d6d72688c776be</guid>
+      <description>Modules In Process FlashBlade Data Encryption Module | Pure Storage, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Google CPA2601 Cryptolib | Google LLC View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">0a7c7f85d79cdb197d9276c097e535265fe9289f5c071b0302a5b2698aec4216</guid>
+      <description>Modules In Process Google CPA2601 Cryptolib | Google LLC View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">75e59f2bcb254e820899b8fec2dd9c0274dba07fb0080caf67080b5eba09a976</guid>
+      <description>Modules In Process Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</description>
+    </item>    <item>
+      <title>new: Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">23f3fc1e4d295911c52e969698482492880af4d49597d44a0622563d2964fe96</guid>
+      <description>Modules In Process Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">881c04816b4d08d8d5203e04d2177da561d1aeb48ec46c76a0c01873d3057390</guid>
+      <description>Modules In Process IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: WaveLogic 5 Extreme Encryption Modem | Ciena Corporation View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">776d5f85e82c8c4615b4fa3fadda68f7649134009f8cbe480557993662fd7213</guid>
+      <description>Modules In Process WaveLogic 5 Extreme Encryption Modem | Ciena Corporation View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
     </item>
   </channel>
 </rss>
