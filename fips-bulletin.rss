@@ -5,6 +5,91 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: qlog: Structured Logging for Network Protocols</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-main-schema/</link>
+      <guid isPermaLink="false">5fd772a72d04f30099914290f5628f3d6226065f752fc49f8c88820592a51da8</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-main-schema-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: HTTP/3 qlog event definitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-h3-events/</link>
+      <guid isPermaLink="false">2056cc536675553efee67d3551845898ee907b48d5908ee83aec6c06d90483ea</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-h3-events-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Using the Internet Key Exchange Protocol Version 2 (IKEv2) for PSP Key Management</title>
+      <link>https://datatracker.ietf.org/doc/draft-smyslov-ipsecme-ikev2-psp/</link>
+      <guid isPermaLink="false">83dc9c5f3fb2660e77e0fd190e0a01b8462d1ac7eb46c5401817252a88108d4b</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-smyslov-ipsecme-ikev2-psp-03 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: QUIC event definitions for qlog</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-quic-events/</link>
+      <guid isPermaLink="false">2596d2b59038f8d19a10057e6a9959e18489028a39ae1f533aacdbbdc7808caa</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-quic-events-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: BGP link bandwidth extended community use cases</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-bess-ebgp-dmz/</link>
+      <guid isPermaLink="false">81f9479528c2d7e216c77a88ff3214ad8740b432e3c586979958b0773ee52d1b</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-bess-ebgp-dmz-13 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: IPv6 Terminology Definitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
+      <guid isPermaLink="false">710c51f2d6ee85ad4ea0e35a6e2dd22f9af397080646e7023abe6ca0b973b8a9</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-only-09 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Performance Measurement Using Simple Two-Way Active Measurement Protocol (STAMP) for Segment Routing over the MPLS Data Plane</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-spring-stamp-srpm-mpls/</link>
+      <guid isPermaLink="false">a9dd57a3638abf1b66a00167724c9b1c1da46f8ccd16a85bf8ae8895b5052598</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | WG Last Call | draft-ietf-spring-stamp-srpm-mpls-18 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Token Status List (TSL)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/</link>
+      <guid isPermaLink="false">94fb93499863223206d4bae2d4f87854e41b999e6ba04df9eb57d2c29542e9cd</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-oauth-status-list-22 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
+      <guid isPermaLink="false">99bd4331d23c963e19c0c803747089da60fcfe736bf9c4f516272c5727f9d8db</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-12 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link>
+      <guid isPermaLink="false">67d6d16f7739877c51c56a77c687145d0874fe21ce2a5ff119547aa54d806161</guid>
+      <description>Cisco PSIRT Advisories SIR High | CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634 | 2026-12-14 18:58:44.0 | revision 1.11 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>removed: Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">c6911729c1ffaa1fc692ed3c7e13768545bb908222fe9ce0d12812b7182ddcd3</guid>
+      <description>Modules In Process Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>removed: IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">82f867d5898cc444124df220336be534902a2668e5d702bb62845a2343e3eed0</guid>
+      <description>Modules In Process IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>removed: IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">14f50edabbd53612824a6f2759e5a7774145acf5b004c1cfce45b7748d31c302</guid>
+      <description>Modules In Process IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+    </item>    <item>
+      <title>updated: Apple corecrypto Module OS 26 [Apple silicon, Kernel, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">251c2d4919cdd4939ec281dfcc07cb2c944199bd788e1a11d3131a15f8799b6a</guid>
+      <description>Modules In Process Apple corecrypto Module OS 26 [Apple silicon, Kernel, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</description>
+    </item>    <item>
+      <title>updated: Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">3c06a17db5017a6db609e48e851650c285a40b4007ef7b375a8a96db2b4bf1b7</guid>
+      <description>Modules In Process Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</description>
+    </item>    <item>
+      <title>updated: Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">59743bf8b2b12f7c81381b3b6e9a8741f31f1ad3f3a50ae3424751348ae5376a</guid>
+      <description>Modules In Process Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</description>
+    </item>    <item>
+      <title>updated: Samsung SCrypto Cryptographic Module v2.9 | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">663c86f50c8dc8ed9a95cf3615899cea009476ae0d13e6e441965863838d1ea4</guid>
+      <description>Modules In Process Samsung SCrypto Cryptographic Module v2.9 | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</description>
+    </item>    <item>
       <title>new: NVIDIA ConnectX-9 Cryptographic Subsystem | NVIDIA | FIPS 140-3 | 12/11/2026</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
       <guid isPermaLink="false">5fedf5977a9b6d498b818803315fad4e43887c6f33a9c6f490c4d309c6572825</guid>
