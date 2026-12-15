@@ -5,6 +5,11 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: IPv6-mostly Networks: Deployment and Operations Considerations</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-6mops/</link>
+      <guid isPermaLink="false">8104a9204d2123a2954e8b1353d15593fcd5d49cb53704878362c1881af2b833</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-6mops-15 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>new: qlog: Structured Logging for Network Protocols</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-main-schema/</link>
       <guid isPermaLink="false">5fd772a72d04f30099914290f5628f3d6226065f752fc49f8c88820592a51da8</guid>
