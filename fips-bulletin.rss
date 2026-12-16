@@ -5,6 +5,76 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: Bundle Protocol Security (BPSec) COSE Context</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
+      <guid isPermaLink="false">3d155a540a35186d3d75d7b4a2c3aafbf99e2cef0c9075810614f23bdceafef8</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-dtn-bpsec-cose-22 | 2026-11-20 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Module-Lattice-Based Signatures with Merkle Tree Ladders (MTL-ML-DSA) for DNSSEC with SigTag Extension</title>
+      <link>https://datatracker.ietf.org/doc/draft-hdong-dnsop-ml-dsa-mtl-dnssec-sigtag-ext/</link>
+      <guid isPermaLink="false">2c592896dfe78127e167ae7d983393f9584d9f470c166cc96b49ef2a6a8d8d42</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-hdong-dnsop-ml-dsa-mtl-dnssec-sigtag-ext-02 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: An EAT Profile for Trustworthy Device Assignment</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-rats-eat-da/</link>
+      <guid isPermaLink="false">e8c6270a7976854a8ec4219362a7d062f90ccaac7aa4ece4ab82b928d47939be</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-rats-eat-da-01 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: A Profile for Autonomous System Provider Authorization</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/</link>
+      <guid isPermaLink="false">9dcbf748833b1eb20bb474ce6a7397490a4d51c26be41f0c4f3ce53c852e6682</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-sidrops-aspa-profile-33 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Module-Lattice-Based Signatures with Merkle Tree Ladders (MTL-ML-DSA) for DNSSEC</title>
+      <link>https://datatracker.ietf.org/doc/draft-kaizer-dnsop-ml-dsa-mtl-dnssec/</link>
+      <guid isPermaLink="false">a92ba399212686b56b9f69f6d752992fd3e7b3bc4636cce399b636c80c29b261</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-kaizer-dnsop-ml-dsa-mtl-dnssec-07 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Token Status List (TSL)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/</link>
+      <guid isPermaLink="false">129e57934a93d42be15fc06b68c226cb885e76e6a1f25f97fb991bde8a136dca</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-oauth-status-list-22 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: IPv6 Terminology Definitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
+      <guid isPermaLink="false">75819c4ce3e8f054766ddec880e3c6a38d595d319069f07e55788ff3e37b962e</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-only-10 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: RFC 10085: BGP Flow Specification Redirect-to-IP Action</title>
+      <link>https://www.rfc-editor.org/info/rfc10085/</link>
+      <guid isPermaLink="false">3bdaed5ea89a54f801918ab5efd589ec92c062077038c5da7dfbd6957c3ab21e</guid>
+      <description>IETF RFCs affecting FIPS or Cisco Cisco | Wed, 16 Dec 2026 00:00:00 GMT | RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and Forwarding) action for policy-based forwarding. This mechanism can be difficult to use, particularly in networks without Layer 3 VPN infrastruc</description>
+    </item>    <item>
+      <title>new: RFC 10093: BGP Next Hop-Dependent Characteristics Attribute</title>
+      <link>https://www.rfc-editor.org/info/rfc10093/</link>
+      <guid isPermaLink="false">f1a6fbfbbe8f9eb9f9a2d49d4b766c87277838ad8c4b9e6e24ca0ec52f8403c7</guid>
+      <description>IETF RFCs affecting FIPS or Cisco Cisco | Wed, 16 Dec 2026 00:00:00 GMT | RFC 5492 allows a BGP speaker to advertise its capabilities to a peer. When a route is propagated beyond the immediate peer, it is useful to allow certain characteristics to be conveyed further. In particular, it is useful to advertise forwarding-plane features. This specification defines a BGP transitive attribute to carry such information: the Next Hop-Dependent Characteristics Attribute (NHC). Unlike the capabilities defined by RFC 5492, the characteris</description>
+    </item>    <item>
+      <title>new: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV</link>
+      <guid isPermaLink="false">fe26d596f7c09b0c9d224bedbb24c276a7f4a7277932628d0b05c8fb2650a555</guid>
+      <description>Cisco Known Exploited CVEs KEV | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | CVE-2026-131524 | added 2026-12-16 | due 2026-12-19 | Follow the vendor advisory</description>
+    </item>    <item>
+      <title>updated: Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</link>
+      <guid isPermaLink="false">ce4921289c7c22123debb17dde7bedb73d0b5c597f43e9a93e4ba56cc325aa8a</guid>
+      <description>Cisco PSIRT Advisories SIR High | CVE-2026-114938 | 2026-12-16 16:44:54.0 | revision 1.7 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>new: Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV</link>
+      <guid isPermaLink="false">d43c11ccf835c4910ffe78e003d1da940ffe431a0b88ecaedd9db648cae85496</guid>
+      <description>Cisco PSIRT Advisories SIR Critical | CVE-2026-131524 | 2026-12-16 16:00:00.0 | revision 1.0 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>updated: Cisco Advance Notification for Publication of December 16, 2026, Security Advisories</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH</link>
+      <guid isPermaLink="false">9fd00d97a9758b1087265c9ddd4d9c06c656013abba60631c36006f195ede3d0</guid>
+      <description>Cisco PSIRT Advisories SIR Informational | CVE-2026-131524, CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529 | 2026-12-16 16:00:53.0 | revision 1.1 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>new: Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x</link>
+      <guid isPermaLink="false">ff9117d4e7c893bff1a3a7b66440dfb9c5417036c76ac2d1ff740a6389f68698</guid>
+      <description>Cisco PSIRT Advisories SIR High | CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529 | 2026-12-16 16:00:00.0 | revision 1.0 | Follow the Cisco advisory</description>
+    </item>    <item>
       <title>new: Post-Quantum Two-User Ring Signatures for Deniable Authentication</title>
       <link>https://datatracker.ietf.org/doc/draft-hashimoto-cfrg-deniable-sigs/</link>
       <guid isPermaLink="false">a98753c3d38cd0eb336d0b58bd4fefb3cead0ed4d25861d82c73c1dee4eceb0e</guid>
@@ -134,76 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
       <guid isPermaLink="false">69f3fcb14023f5345d5f8eac0f06208e4b6c9d3c6ed1ea818118414bb8921b81</guid>
       <description>Implementation Under Test Windows OS Loader (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
-    </item>    <item>
-      <title>new: Kernel Mode Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">8bdbe86d67de3315d668bcfafb928d2f17937fb9c9516d1585ba91c1ff574827</guid>
-      <description>Implementation Under Test Kernel Mode Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
-    </item>    <item>
-      <title>new: Boot Manager (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">eb85280ed5ac4a82b244dc0aaa722242539f90e4d2bd60ebe05e671a1d9eb452</guid>
-      <description>Implementation Under Test Boot Manager (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
-    </item>    <item>
-      <title>new: Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">66dec479d6974e141779339674badd00b0cd24f415b8a52f26ca27ccf32a6712</guid>
-      <description>Implementation Under Test Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
-    </item>    <item>
-      <title>updated: Key Variable Loader (KVL) 5000 PIKE | Motorola Solutions Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">d614bee84f27298c8ea36719803066e5b903fa1f3f124f486d70e624cca4b38a</guid>
-      <description>Modules In Process Key Variable Loader (KVL) 5000 PIKE | Motorola Solutions Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: Samsung Kernel Cryptographic Module | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">fbb7f8a32fcaf7424771b00f89fdd6215cbd68bd667396542e2e342992012cbc</guid>
-      <description>Modules In Process Samsung Kernel Cryptographic Module | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: Canonical Ltd. Ubuntu 24.04 Libgcrypt Cryptographic Module | Canonical Ltd. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">a16d02d48f303eb2862417ea2797a4541295942bad63d26a343fbb49fbaa6050</guid>
-      <description>Modules In Process Canonical Ltd. Ubuntu 24.04 Libgcrypt Cryptographic Module | Canonical Ltd. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: IDPrime930C/3930C FIDO2.1 | THALES View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">447d900a2feb9ddbe4417f1428461f74d2504cb10b7fcef861011a670c27a654</guid>
-      <description>Modules In Process IDPrime930C/3930C FIDO2.1 | THALES View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: HPE Juniper Networks SRX300, SRX320, SRX340, SRX345, and SRX345-DUAL Firewalls | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">8210ddea5d67fc5673ee729fd9b92218bf93902dde4dfc699cafd2bb1988d518</guid>
-      <description>Modules In Process HPE Juniper Networks SRX300, SRX320, SRX340, SRX345, and SRX345-DUAL Firewalls | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">7525e53579ba0a8931b2efe5642048f439176bb4ef54924b724f686c49eab7a6</guid>
-      <description>Modules In Process Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>new: Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Pending Review (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">c25ffb1e8418ab2b59512a20b470234ae2a37e90a3f4cdf31b4c6bf382653c5e</guid>
-      <description>Modules In Process Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Pending Review (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: OTP Token | FEITIAN Technologies Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">53120c0e26fb3960c49700e7c1de6cae7caaa49d70138dc846890e9f51112534</guid>
-      <description>Modules In Process OTP Token | FEITIAN Technologies Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: Qualcomm® Snapdragon Guardian Crypto Engine | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">1561e65c9c4ba4f7c527ce69059e7a4083902c4eec8c9f4f3259d2c3637f2406</guid>
-      <description>Modules In Process Qualcomm® Snapdragon Guardian Crypto Engine | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: NetApp CryptoMod | NetApp, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">34d6b06489a92e5986c5161d938d5552abf2c184f7b26265302d06865f8cdd8d</guid>
-      <description>Modules In Process NetApp CryptoMod | NetApp, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
-    </item>    <item>
-      <title>updated: BC-FJA (Bouncy Castle FIPS Java API) | Legion of the Bouncy Castle Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">419cf1bcb3a23468986c0b1d1ac82b7a46ac6778d87e67dcda01cd2ea73aab70</guid>
-      <description>Modules In Process BC-FJA (Bouncy Castle FIPS Java API) | Legion of the Bouncy Castle Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
     </item>
   </channel>
 </rss>
