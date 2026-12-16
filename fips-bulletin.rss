@@ -5,190 +5,205 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
-      <title>updated: IPv6-mostly Networks: Deployment and Operations Considerations</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-6mops/</link>
-      <guid isPermaLink="false">8104a9204d2123a2954e8b1353d15593fcd5d49cb53704878362c1881af2b833</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-6mops-15 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+      <title>new: Post-Quantum Two-User Ring Signatures for Deniable Authentication</title>
+      <link>https://datatracker.ietf.org/doc/draft-hashimoto-cfrg-deniable-sigs/</link>
+      <guid isPermaLink="false">a98753c3d38cd0eb336d0b58bd4fefb3cead0ed4d25861d82c73c1dee4eceb0e</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-hashimoto-cfrg-deniable-sigs-00 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>new: qlog: Structured Logging for Network Protocols</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-main-schema/</link>
-      <guid isPermaLink="false">5fd772a72d04f30099914290f5628f3d6226065f752fc49f8c88820592a51da8</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-main-schema-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+      <title>updated: BBS per Verifier Linkability</title>
+      <link>https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-per-verifier-linkability/</link>
+      <guid isPermaLink="false">32b0ceaa32dd1a7bea9d98e4e87096dec15d14c7bdc50d1b43a5d66c7a77d433</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-irtf-cfrg-bbs-per-verifier-linkability-07 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>new: HTTP/3 qlog event definitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-h3-events/</link>
-      <guid isPermaLink="false">2056cc536675553efee67d3551845898ee907b48d5908ee83aec6c06d90483ea</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-h3-events-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+      <title>new: CCF Profile for COSE Receipts</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
+      <guid isPermaLink="false">c44245c67510b201eed688f0d2f116c4f55b5ace6af08963be4ad39acebb2022</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-07 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>new: Using the Internet Key Exchange Protocol Version 2 (IKEv2) for PSP Key Management</title>
-      <link>https://datatracker.ietf.org/doc/draft-smyslov-ipsecme-ikev2-psp/</link>
-      <guid isPermaLink="false">83dc9c5f3fb2660e77e0fd190e0a01b8462d1ac7eb46c5401817252a88108d4b</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-smyslov-ipsecme-ikev2-psp-03 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+      <title>new: Post-Quantum Signature Experiments and Migration Considerations for the Resource Public Key Infrastructure (RPKI)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-pqc-rpki/</link>
+      <guid isPermaLink="false">dad547f8da9fa11c036692233a4b0938b003e59b66e0e8bab82aa528090bbeb1</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-ietf-sidrops-pqc-rpki-00 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>new: QUIC event definitions for qlog</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-quic-qlog-quic-events/</link>
-      <guid isPermaLink="false">2596d2b59038f8d19a10057e6a9959e18489028a39ae1f533aacdbbdc7808caa</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-quic-qlog-quic-events-16 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: BGP link bandwidth extended community use cases</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-bess-ebgp-dmz/</link>
-      <guid isPermaLink="false">81f9479528c2d7e216c77a88ff3214ad8740b432e3c586979958b0773ee52d1b</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-bess-ebgp-dmz-13 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: IPv6 Terminology Definitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
-      <guid isPermaLink="false">710c51f2d6ee85ad4ea0e35a6e2dd22f9af397080646e7023abe6ca0b973b8a9</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-only-09 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Performance Measurement Using Simple Two-Way Active Measurement Protocol (STAMP) for Segment Routing over the MPLS Data Plane</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-spring-stamp-srpm-mpls/</link>
-      <guid isPermaLink="false">a9dd57a3638abf1b66a00167724c9b1c1da46f8ccd16a85bf8ae8895b5052598</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | WG Last Call | draft-ietf-spring-stamp-srpm-mpls-18 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Token Status List (TSL)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/</link>
-      <guid isPermaLink="false">94fb93499863223206d4bae2d4f87854e41b999e6ba04df9eb57d2c29542e9cd</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-oauth-status-list-22 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
+      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
-      <guid isPermaLink="false">99bd4331d23c963e19c0c803747089da60fcfe736bf9c4f516272c5727f9d8db</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-12 | 2026-12-14 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+      <guid isPermaLink="false">7ec8856cf3c9515f280b1b850feb7c275c144090cafc16a1cd194c9e1fd1e1a6</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-13 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>updated: Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link>
-      <guid isPermaLink="false">67d6d16f7739877c51c56a77c687145d0874fe21ce2a5ff119547aa54d806161</guid>
-      <description>Cisco PSIRT Advisories SIR High | CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634 | 2026-12-14 18:58:44.0 | revision 1.11 | Follow the Cisco advisory</description>
+      <title>new: SLH-DSA-SHA2-256s and SLH-DSA-SHAKE-256s for COSE</title>
+      <link>https://datatracker.ietf.org/doc/draft-dogru-cose-slh-dsa-256s/</link>
+      <guid isPermaLink="false">80b6a8f834a1a0876ed42de98c9ca8811cc7ba4095f4429ad5ac472117ad3b42</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-dogru-cose-slh-dsa-256s-00 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>removed: Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">c6911729c1ffaa1fc692ed3c7e13768545bb908222fe9ce0d12812b7182ddcd3</guid>
-      <description>Modules In Process Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <title>new: Internet X.509 Public Key Infrastructure: Algorithm Identifiers for SLH-DSA with a Limited Number of Signatures (SLH-DSA-FEW)</title>
+      <link>https://datatracker.ietf.org/doc/draft-kousidis-lamps-x509-slhdsa-fewsigs/</link>
+      <guid isPermaLink="false">283ad2c37df74f0339e164a982f30a419e2c6642d791382a0c69d862c677fb0d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-kousidis-lamps-x509-slhdsa-fewsigs-00 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>removed: IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">82f867d5898cc444124df220336be534902a2668e5d702bb62845a2343e3eed0</guid>
-      <description>Modules In Process IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <title>new: The BBS Signature Scheme</title>
+      <link>https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-signatures/</link>
+      <guid isPermaLink="false">cde996e2b590847bcf646db3666e071641402ec8d5ca24ac3c0147c8398a7e58</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-irtf-cfrg-bbs-signatures-16 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>removed: IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">14f50edabbd53612824a6f2759e5a7774145acf5b004c1cfce45b7748d31c302</guid>
-      <description>Modules In Process IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <title>new: IP Flow Information Export (IPFIX) Alternate-Marking Information Elements</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-opsawg-ipfix-alt-mark/</link>
+      <guid isPermaLink="false">de3324bef6da6bf10322c676bfb4a5d89137b74572616aa786953485dd67e769</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | WG Last Call | draft-ietf-opsawg-ipfix-alt-mark-12 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>updated: Apple corecrypto Module OS 26 [Apple silicon, Kernel, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">251c2d4919cdd4939ec281dfcc07cb2c944199bd788e1a11d3131a15f8799b6a</guid>
-      <description>Modules In Process Apple corecrypto Module OS 26 [Apple silicon, Kernel, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</description>
+      <title>updated: Blind BBS Signatures</title>
+      <link>https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-blind-signatures/</link>
+      <guid isPermaLink="false">ea62e0f49417fec9d0c37b6ec885e7b4e5d8888075122c3e18d5c89edbb40c85</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-irtf-cfrg-bbs-blind-signatures-07 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>updated: Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">3c06a17db5017a6db609e48e851650c285a40b4007ef7b375a8a96db2b4bf1b7</guid>
-      <description>Modules In Process Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</description>
+      <title>updated: Recommendations for IPv6 Testing of Applications</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-app-testing/</link>
+      <guid isPermaLink="false">6ebbfdbadacf7eb2b677ded42e63c8e2dca125529dca00e21bbee91d8313379e</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-app-testing-13 | 2026-09-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>updated: Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">59743bf8b2b12f7c81381b3b6e9a8741f31f1ad3f3a50ae3424751348ae5376a</guid>
-      <description>Modules In Process Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/14/2026)</description>
+      <title>new: Bubble PQC: Object Lifecycle and Composition Rules over Post-Quantum Primitives</title>
+      <link>https://datatracker.ietf.org/doc/draft-av-bubble-pqc/</link>
+      <guid isPermaLink="false">b0ed88a1b3993b4fcd3ef2d0a388784afd366b00b570edcfca7144b2443c167d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-av-bubble-pqc-00 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
-      <title>updated: Samsung SCrypto Cryptographic Module v2.9 | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">663c86f50c8dc8ed9a95cf3615899cea009476ae0d13e6e441965863838d1ea4</guid>
-      <description>Modules In Process Samsung SCrypto Cryptographic Module v2.9 | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/14/2026)</description>
-    </item>    <item>
-      <title>new: NVIDIA ConnectX-9 Cryptographic Subsystem | NVIDIA | FIPS 140-3 | 12/11/2026</title>
+      <title>removed: Cryptographic Primitives Library (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">5fedf5977a9b6d498b818803315fad4e43887c6f33a9c6f490c4d309c6572825</guid>
-      <description>Implementation Under Test NVIDIA ConnectX-9 Cryptographic Subsystem | NVIDIA | FIPS 140-3 | 12/11/2026</description>
+      <guid isPermaLink="false">fd97d30f8595140392eb0c5c1367c7c6afa2667aab4f492f1a6582353800e153</guid>
+      <description>Implementation Under Test Cryptographic Primitives Library (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Solidigm™ P5430 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">1957dcc1bc88e44316dab86365be6f876f2d9831aadee7d7ba70fe9ce6832c6c</guid>
-      <description>Modules In Process Solidigm™ P5430 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
+      <title>removed: Kernel Mode Cryptographic Primitives Library (Windows 11 version 23H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">e749672ccb1c88a67fcc8e2355b007ebb947cb0a2071e1497fb10b5e8ace9fbc</guid>
+      <description>Implementation Under Test Kernel Mode Cryptographic Primitives Library (Windows 11 version 23H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Silvus Streamcaster Series Mesh 4k Radio | Silvus Technologies View Contacts | FIPS 140-3 | Finalization (11/25/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">8b9a7da465da9f8315a25fc77dea08e8068612f9284a489f46b9f646d14d0819</guid>
-      <description>Modules In Process Silvus Streamcaster Series Mesh 4k Radio | Silvus Technologies View Contacts | FIPS 140-3 | Finalization (11/25/2026)</description>
+      <title>removed: Cryptographic Primitives Library (Windows 11 version 23H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">de2a9e2c278c1dac0a49b930fea4ae508b65aa324eb3000464b7e88b94194ac9</guid>
+      <description>Implementation Under Test Cryptographic Primitives Library (Windows 11 version 23H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Amazon Linux 2023 Kernel Cryptographic API | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/7/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">a80e780ae7814aa0c31f0e6ad29f18685a57976aee1196caa08425659ba87d2c</guid>
-      <description>Modules In Process Amazon Linux 2023 Kernel Cryptographic API | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/7/2026)</description>
+      <title>removed: Secure Kernel Code Integrity (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">70e863fdd1d4ed610e92120809e43a9c99d7fd3cba6685a68aa471347e31c270</guid>
+      <description>Implementation Under Test Secure Kernel Code Integrity (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Security Builder FIPS Java Module | Blackberry Limited View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">bc2e891abe14d79acc777c55b1f0fa34976666c959b24ed3325ebb5881768bd0</guid>
-      <description>Modules In Process Security Builder FIPS Java Module | Blackberry Limited View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
+      <title>removed: Kernel Mode Cryptographic Primitives Library (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">a662c07628e5be37036a1a569842b106e7d88a6aa5f38de561a2f247d01717ff</guid>
+      <description>Implementation Under Test Kernel Mode Cryptographic Primitives Library (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Solidigm™ P5336 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">b80fdc10e1ab5803df9aaaab4b1f5e422987d01c3bca71889db99d08f2736609</guid>
-      <description>Modules In Process Solidigm™ P5336 SSD | Solidigm Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/4/2026)</description>
+      <title>removed: Windows OS Loader (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">c7a4bfd5fd0cc031a56514aa63df6a0802260a8d8359402613c3a761cf377a8b</guid>
+      <description>Implementation Under Test Windows OS Loader (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>removed: Cisco 8800 Series Routers without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (1/29/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">7d7ab60a29434e7e07169dd734f04f9d21b095e5f8d0361687732c5b4f5a44eb</guid>
-      <description>Modules In Process Cisco 8800 Series Routers without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (1/29/2026)</description>
+      <title>removed: Code Integrity (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">9038847175b9aaf43b6eba43f3a4135abf786a5e779a00176c5f0f8e0bd18602</guid>
+      <description>Implementation Under Test Code Integrity (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series | Phison Electronics Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">d792565936595eb9bde67b7a2d83dd5833c62792bbad867d2c04d3a466efed59</guid>
-      <description>Modules In Process Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series | Phison Electronics Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+      <title>removed: Boot Manager (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">7282dfa10fe0cfefef2db9d90fa8fbc2c7a7ffd2c69edb18cde4039b852711a1</guid>
+      <description>Implementation Under Test Boot Manager (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: FortiGate 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">16b983a910c7855e477e985007ef7c5bd05e0599f963a00934a59e92faa9d766</guid>
-      <description>Modules In Process FortiGate 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
+      <title>removed: SymCrypt Cryptographic Library (Linux-based OS on Intel x64, AMD x64) | Microsoft Corporation | FIPS 140-3 | 5/22/2024</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">5261c670d95f31cf827f16580b83f84f7990ca1ce4e5cdbd2e26396b261c3ddc</guid>
+      <description>Implementation Under Test SymCrypt Cryptographic Library (Linux-based OS on Intel x64, AMD x64) | Microsoft Corporation | FIPS 140-3 | 5/22/2024</description>
     </item>    <item>
-      <title>updated: Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">ca39eea3610eb82d17e2e5d683a7af10f91b5116e87947e8edc892890760ad73</guid>
-      <description>Modules In Process Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module | Hitachi Vantara, Ltd. View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <title>removed: BitLocker Dump Filter (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">5c89841dbe1ba25ec9603f6b2c258ea7199760efa196387e8090d2fa6d5586ab</guid>
+      <description>Implementation Under Test BitLocker Dump Filter (Windows 11 version 24H2, Windows Server 2025, Azure Local version 24H2) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">c540f81c067d1337a9de5028a5a20c86b10661960e65dc47921c18c577425f49</guid>
-      <description>Modules In Process Nokia SR Cryptographic Module (SRCM) | Nokia Corporation View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+      <title>new: BitLocker Dump Filter (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">2ed9372ef31a2917f4969ff5d0cbab19005d3209f7696b7d7baceae414c5ec18</guid>
+      <description>Implementation Under Test BitLocker Dump Filter (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: Dell BSAFE Crypto Module for C 3.1 | Dell Australia Pty Limited, BSAFE Product Team View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">00c2582a0daecc40a17ff2daba422f68d621031f33ab21bd34582762820c479c</guid>
-      <description>Modules In Process Dell BSAFE Crypto Module for C 3.1 | Dell Australia Pty Limited, BSAFE Product Team View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</description>
+      <title>new: Secure Kernel Code Integrity (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">fdb31c6e1439fc7785fac0d0db2240a5d878b4df7df3629bf88b6c33c141a535</guid>
+      <description>Implementation Under Test Secure Kernel Code Integrity (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">45c81b770c5c4c95438fc17758d4216b5dddacfde51c7cd76caa91227b3713e2</guid>
-      <description>Modules In Process IDPrime930C/3930C | THALES View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <title>new: Code Integrity (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">74a849f9dd17618af7efad7ab4745152c2abd820be131078e1eb9be95f3a8745</guid>
+      <description>Implementation Under Test Code Integrity (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: FlashBlade Data Encryption Module | Pure Storage, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">c38bf92d112b7b76c09f9c91217d927c369a64fb86e26cb177d6d72688c776be</guid>
-      <description>Modules In Process FlashBlade Data Encryption Module | Pure Storage, Inc. View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
+      <title>new: Windows OS Loader (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">69f3fcb14023f5345d5f8eac0f06208e4b6c9d3c6ed1ea818118414bb8921b81</guid>
+      <description>Implementation Under Test Windows OS Loader (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: Google CPA2601 Cryptolib | Google LLC View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">0a7c7f85d79cdb197d9276c097e535265fe9289f5c071b0302a5b2698aec4216</guid>
-      <description>Modules In Process Google CPA2601 Cryptolib | Google LLC View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+      <title>new: Kernel Mode Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">8bdbe86d67de3315d668bcfafb928d2f17937fb9c9516d1585ba91c1ff574827</guid>
+      <description>Implementation Under Test Kernel Mode Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">75e59f2bcb254e820899b8fec2dd9c0274dba07fb0080caf67080b5eba09a976</guid>
-      <description>Modules In Process Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/11/2026)</description>
+      <title>new: Boot Manager (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">eb85280ed5ac4a82b244dc0aaa722242539f90e4d2bd60ebe05e671a1d9eb452</guid>
+      <description>Implementation Under Test Boot Manager (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>new: Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">23f3fc1e4d295911c52e969698482492880af4d49597d44a0622563d2964fe96</guid>
-      <description>Modules In Process Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/11/2026)</description>
+      <title>new: Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">66dec479d6974e141779339674badd00b0cd24f415b8a52f26ca27ccf32a6712</guid>
+      <description>Implementation Under Test Cryptographic Primitives Library (Windows 11 version 25H2 and 24H2, Windows Server 2025, Azure Local) | Microsoft Corporation | FIPS 140-3 | 4/10/2025</description>
     </item>    <item>
-      <title>updated: IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</title>
+      <title>updated: Key Variable Loader (KVL) 5000 PIKE | Motorola Solutions Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">881c04816b4d08d8d5203e04d2177da561d1aeb48ec46c76a0c01873d3057390</guid>
-      <description>Modules In Process IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230 | Thales View Contacts | FIPS 140-3 | Finalization (12/11/2026)</description>
+      <guid isPermaLink="false">d614bee84f27298c8ea36719803066e5b903fa1f3f124f486d70e624cca4b38a</guid>
+      <description>Modules In Process Key Variable Loader (KVL) 5000 PIKE | Motorola Solutions Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
     </item>    <item>
-      <title>updated: WaveLogic 5 Extreme Encryption Modem | Ciena Corporation View Contacts | FIPS 140-3 | Review (12/11/2026)</title>
+      <title>updated: Samsung Kernel Cryptographic Module | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">776d5f85e82c8c4615b4fa3fadda68f7649134009f8cbe480557993662fd7213</guid>
-      <description>Modules In Process WaveLogic 5 Extreme Encryption Modem | Ciena Corporation View Contacts | FIPS 140-3 | Review (12/11/2026)</description>
+      <guid isPermaLink="false">fbb7f8a32fcaf7424771b00f89fdd6215cbd68bd667396542e2e342992012cbc</guid>
+      <description>Modules In Process Samsung Kernel Cryptographic Module | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: Canonical Ltd. Ubuntu 24.04 Libgcrypt Cryptographic Module | Canonical Ltd. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">a16d02d48f303eb2862417ea2797a4541295942bad63d26a343fbb49fbaa6050</guid>
+      <description>Modules In Process Canonical Ltd. Ubuntu 24.04 Libgcrypt Cryptographic Module | Canonical Ltd. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: IDPrime930C/3930C FIDO2.1 | THALES View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">447d900a2feb9ddbe4417f1428461f74d2504cb10b7fcef861011a670c27a654</guid>
+      <description>Modules In Process IDPrime930C/3930C FIDO2.1 | THALES View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: HPE Juniper Networks SRX300, SRX320, SRX340, SRX345, and SRX345-DUAL Firewalls | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">8210ddea5d67fc5673ee729fd9b92218bf93902dde4dfc699cafd2bb1988d518</guid>
+      <description>Modules In Process HPE Juniper Networks SRX300, SRX320, SRX340, SRX345, and SRX345-DUAL Firewalls | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">7525e53579ba0a8931b2efe5642048f439176bb4ef54924b724f686c49eab7a6</guid>
+      <description>Modules In Process Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>new: Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Pending Review (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">c25ffb1e8418ab2b59512a20b470234ae2a37e90a3f4cdf31b4c6bf382653c5e</guid>
+      <description>Modules In Process Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Pending Review (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: OTP Token | FEITIAN Technologies Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">53120c0e26fb3960c49700e7c1de6cae7caaa49d70138dc846890e9f51112534</guid>
+      <description>Modules In Process OTP Token | FEITIAN Technologies Co., Ltd. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: Qualcomm® Snapdragon Guardian Crypto Engine | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">1561e65c9c4ba4f7c527ce69059e7a4083902c4eec8c9f4f3259d2c3637f2406</guid>
+      <description>Modules In Process Qualcomm® Snapdragon Guardian Crypto Engine | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: NetApp CryptoMod | NetApp, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">34d6b06489a92e5986c5161d938d5552abf2c184f7b26265302d06865f8cdd8d</guid>
+      <description>Modules In Process NetApp CryptoMod | NetApp, Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/15/2026)</description>
+    </item>    <item>
+      <title>updated: BC-FJA (Bouncy Castle FIPS Java API) | Legion of the Bouncy Castle Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">419cf1bcb3a23468986c0b1d1ac82b7a46ac6778d87e67dcda01cd2ea73aab70</guid>
+      <description>Modules In Process BC-FJA (Bouncy Castle FIPS Java API) | Legion of the Bouncy Castle Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/15/2026)</description>
     </item>
   </channel>
 </rss>
