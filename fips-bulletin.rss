@@ -5,6 +5,61 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: IPv6-mostly Networks: Deployment and Operations Considerations</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-6mops/</link>
+      <guid isPermaLink="false">9d2f601929d438b520b91d28fe05a2ac97b2d7910b36728b840c8b1cc1c1ef18</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-v6ops-6mops-16 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Processing Keys That Cannot Be Used in JSON Web Key (JWK) Sets</title>
+      <link>https://datatracker.ietf.org/doc/draft-laxsharma-jose-jwk-set-processing/</link>
+      <guid isPermaLink="false">dffb4e7f60005696f1ca7eac1bde4ded2002dd79bed1d526c528a0af3e840e7d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-laxsharma-jose-jwk-set-processing-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: A Delivered Key Is Not an Activated Key: Protected Key Activation, Anti-Downgrade Control and Payload-Bound Transfer for QKD, Post-Quantum and Hybrid Sessions</title>
+      <link>https://datatracker.ietf.org/doc/draft-das-key-activation-anti-downgrade/</link>
+      <guid isPermaLink="false">378790ab5f8be922ebf8788b67a814316915357af5abadd5a067c5765b24d4cc</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-das-key-activation-anti-downgrade-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Using the Well-Known IPv6 Prefix to Represent Non-Globally Reachable IPv4 Addresses</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-nat64-wkp-1918/</link>
+      <guid isPermaLink="false">42542a9d0ecf719398d9c5da5d5d7e4c1d7686ac51c19647feb1191a6ccdde63</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-v6ops-nat64-wkp-1918-13 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: A Profile for Autonomous System Provider Authorization</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/</link>
+      <guid isPermaLink="false">81292e020aace562e461f67c466249f05faef98f077f04f27bf001fc87b145f8</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IETF Last Call | draft-ietf-sidrops-aspa-profile-34 | 2027-01-07 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Recommendations for IPv6 Testing of Applications</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-app-testing/</link>
+      <guid isPermaLink="false">c46af5952790fb5669219af0c81937a0578c0547732fa519617483a236f843f6</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-v6ops-ipv6-app-testing-13 | 2026-09-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: CCF Profile for COSE Receipts</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
+      <guid isPermaLink="false">4d76850d60464338a5de6d476c902dfbce6f7fa5d0aa027ccf42861f80c494c8</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-08 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: SLH-DSA for JOSE and COSE</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/</link>
+      <guid isPermaLink="false">e15b77183c5639da6a92b0257c097154438ae47c1735e366ac444db7097ac4aa</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | Approved | draft-ietf-cose-sphincs-plus-12 | 2026-12-13 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
+      <guid isPermaLink="false">6c9366b5a7609a51994c8ef4557754635c36c91b4e318ccc45b8815e302f5343</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-13 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: IPv6 Terminology Definitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
+      <guid isPermaLink="false">e600ee6469a6a8826d7e592b96c43434187876826c98eb2f7d82bd672338b029</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-v6ops-ipv6-only-11 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Post-Quantum Hybrid SecP384r1MLKEM768 Key Agreement for TLS 1.3</title>
+      <link>https://datatracker.ietf.org/doc/draft-stein-tls-secp384r1-mlkem768/</link>
+      <guid isPermaLink="false">ee977ec0fe918e8c20c537e783554c35eb913b0460a1a281416130fd631e1543</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-stein-tls-secp384r1-mlkem768-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>updated: Using the Well-Known IPv6 Prefix to Represent Non-Globally Reachable IPv4 Addresses</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-nat64-wkp-1918/</link>
       <guid isPermaLink="false">42542a9d0ecf719398d9c5da5d5d7e4c1d7686ac51c19647feb1191a6ccdde63</guid>
@@ -149,61 +204,6 @@
       <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
       <guid isPermaLink="false">75819c4ce3e8f054766ddec880e3c6a38d595d319069f07e55788ff3e37b962e</guid>
       <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-only-10 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: RFC 10085: BGP Flow Specification Redirect-to-IP Action</title>
-      <link>https://www.rfc-editor.org/info/rfc10085/</link>
-      <guid isPermaLink="false">3bdaed5ea89a54f801918ab5efd589ec92c062077038c5da7dfbd6957c3ab21e</guid>
-      <description>IETF RFCs affecting FIPS or Cisco Cisco | Wed, 16 Dec 2026 00:00:00 GMT | RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and Forwarding) action for policy-based forwarding. This mechanism can be difficult to use, particularly in networks without Layer 3 VPN infrastruc</description>
-    </item>    <item>
-      <title>new: RFC 10093: BGP Next Hop-Dependent Characteristics Attribute</title>
-      <link>https://www.rfc-editor.org/info/rfc10093/</link>
-      <guid isPermaLink="false">f1a6fbfbbe8f9eb9f9a2d49d4b766c87277838ad8c4b9e6e24ca0ec52f8403c7</guid>
-      <description>IETF RFCs affecting FIPS or Cisco Cisco | Wed, 16 Dec 2026 00:00:00 GMT | RFC 5492 allows a BGP speaker to advertise its capabilities to a peer. When a route is propagated beyond the immediate peer, it is useful to allow certain characteristics to be conveyed further. In particular, it is useful to advertise forwarding-plane features. This specification defines a BGP transitive attribute to carry such information: the Next Hop-Dependent Characteristics Attribute (NHC). Unlike the capabilities defined by RFC 5492, the characteris</description>
-    </item>    <item>
-      <title>new: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV</link>
-      <guid isPermaLink="false">fe26d596f7c09b0c9d224bedbb24c276a7f4a7277932628d0b05c8fb2650a555</guid>
-      <description>Cisco Known Exploited CVEs KEV | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | CVE-2026-131524 | added 2026-12-16 | due 2026-12-19 | Follow the vendor advisory</description>
-    </item>    <item>
-      <title>updated: Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z</link>
-      <guid isPermaLink="false">ce4921289c7c22123debb17dde7bedb73d0b5c597f43e9a93e4ba56cc325aa8a</guid>
-      <description>Cisco PSIRT Advisories SIR High | CVE-2026-114938 | 2026-12-16 16:44:54.0 | revision 1.7 | Follow the Cisco advisory</description>
-    </item>    <item>
-      <title>new: Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV</link>
-      <guid isPermaLink="false">d43c11ccf835c4910ffe78e003d1da940ffe431a0b88ecaedd9db648cae85496</guid>
-      <description>Cisco PSIRT Advisories SIR Critical | CVE-2026-131524 | 2026-12-16 16:00:00.0 | revision 1.0 | Follow the Cisco advisory</description>
-    </item>    <item>
-      <title>updated: Cisco Advance Notification for Publication of December 16, 2026, Security Advisories</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH</link>
-      <guid isPermaLink="false">9fd00d97a9758b1087265c9ddd4d9c06c656013abba60631c36006f195ede3d0</guid>
-      <description>Cisco PSIRT Advisories SIR Informational | CVE-2026-131524, CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529 | 2026-12-16 16:00:53.0 | revision 1.1 | Follow the Cisco advisory</description>
-    </item>    <item>
-      <title>new: Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x</link>
-      <guid isPermaLink="false">ff9117d4e7c893bff1a3a7b66440dfb9c5417036c76ac2d1ff740a6389f68698</guid>
-      <description>Cisco PSIRT Advisories SIR High | CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529 | 2026-12-16 16:00:00.0 | revision 1.0 | Follow the Cisco advisory</description>
-    </item>    <item>
-      <title>new: Post-Quantum Two-User Ring Signatures for Deniable Authentication</title>
-      <link>https://datatracker.ietf.org/doc/draft-hashimoto-cfrg-deniable-sigs/</link>
-      <guid isPermaLink="false">a98753c3d38cd0eb336d0b58bd4fefb3cead0ed4d25861d82c73c1dee4eceb0e</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-hashimoto-cfrg-deniable-sigs-00 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: BBS per Verifier Linkability</title>
-      <link>https://datatracker.ietf.org/doc/draft-irtf-cfrg-bbs-per-verifier-linkability/</link>
-      <guid isPermaLink="false">32b0ceaa32dd1a7bea9d98e4e87096dec15d14c7bdc50d1b43a5d66c7a77d433</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-irtf-cfrg-bbs-per-verifier-linkability-07 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: CCF Profile for COSE Receipts</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
-      <guid isPermaLink="false">c44245c67510b201eed688f0d2f116c4f55b5ace6af08963be4ad39acebb2022</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-07 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Post-Quantum Signature Experiments and Migration Considerations for the Resource Public Key Infrastructure (RPKI)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-pqc-rpki/</link>
-      <guid isPermaLink="false">dad547f8da9fa11c036692233a4b0938b003e59b66e0e8bab82aa528090bbeb1</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-ietf-sidrops-pqc-rpki-00 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
