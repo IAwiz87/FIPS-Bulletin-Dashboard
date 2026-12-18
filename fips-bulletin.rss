@@ -7,6 +7,96 @@
         <item>
       <title>updated: IPv6-mostly Networks: Deployment and Operations Considerations</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-6mops/</link>
+      <guid isPermaLink="false">ac42bfa7a09e1aed277ad47ccc0bc6239adc5c7b422847d9770ea9cb388c9116</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-v6ops-6mops-16 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: BGP AS_PATH Validation Based on Autonomous System Provider Authorization (ASPA) Objects</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-verification/</link>
+      <guid isPermaLink="false">23864d07a970cef67c9530575c72bee5316da4ddd98d48ef9a10a04ae8925b84</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-sidrops-aspa-verification-34 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Supporting Post-Quantum Algorithms in DNSSEC with Local Resolver Policy</title>
+      <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-local-signing-algorithm-policy/</link>
+      <guid isPermaLink="false">e3069d6ae0228b9e7a55597ab74ebe83ea119681c114489464d2a436848dd65c</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jabley-dnsop-local-signing-algorithm-policy-01 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: YANG Data Model for SRv6 Base</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-spring-srv6-yang-base/</link>
+      <guid isPermaLink="false">e4ade5c14660b15a8aa920ff10093ce9fa2a118e663679c0ae63210676fd7f4a</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-spring-srv6-yang-base-03 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: A Transition Plan for Post-Quantum DNSSEC</title>
+      <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-pq-dnssec-transition/</link>
+      <guid isPermaLink="false">e0fe606b36a9deffb3187b67c530613d17b8d53e1225c69292785a32189cfc1f</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jabley-dnsop-pq-dnssec-transition-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts</title>
+      <link>https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/</link>
+      <guid isPermaLink="false">e117eb5a28914ca8adbf97721e29ad92297406b5fc9bdb36e6ea5f662be7d66d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jones-detached-ml-dsa-87-migration-receipts-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: CCF Profile for COSE Receipts</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
+      <guid isPermaLink="false">376a00e756a6d177cd2e24460e5b9f07dc9d588da3d3fe4724baf623ee0579ae</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-08 | 2026-08-11 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
+      <guid isPermaLink="false">8eab724691d31a2858dda12b64a2f10cc96f240886c3d64fe86e2e74da8854ce</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-14 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Verifiable Proof of Environment Attestation Profile</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-rats-vpea/</link>
+      <guid isPermaLink="false">68073b30482c960bbe7840661e989d717a5d07faa4344d35f0a5773c9774ef5f</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-rats-vpea-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: IPv6 Terminology Definitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
+      <guid isPermaLink="false">d1fa69ff384d1fa49ccd6f4174cfce74ec12f81fbb73f6c6c4603d96e77f3e4d</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-v6ops-ipv6-only-11 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link>
+      <guid isPermaLink="false">434d55002cf715a9f7a3556b93d47d745f45380ba0c74ad7c3ba356509cc9739</guid>
+      <description>Cisco PSIRT Advisories SIR High | CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634 | 2026-12-17 20:53:21.0 | revision 1.12 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>updated: Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities</title>
+      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x</link>
+      <guid isPermaLink="false">e31e6efda0e9cccfa9a804e71677dff42057c6b2496cedc220696a0e6a175294</guid>
+      <description>Cisco PSIRT Advisories SIR High | CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529 | 2026-12-17 19:43:20.0 | revision 1.1 | Follow the Cisco advisory</description>
+    </item>    <item>
+      <title>updated: Infoblox Trinzic Virtual Appliances | Infoblox View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">49ba3ed6c20d79747392e8b42db45dd848aed67aaf6c906b4617c77c6df037e5</guid>
+      <description>Modules In Process Infoblox Trinzic Virtual Appliances | Infoblox View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: Thales Cryptovisor K7 Cryptographic Module | Thales View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">6129c34eaa846d87d43237247adf1d8da649ed7518ad7cece8039d9d372aa16d</guid>
+      <description>Modules In Process Thales Cryptovisor K7 Cryptographic Module | Thales View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: IBM 4770-001 EP11 Hardware Security Module | IBM View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">f3a9b9eddf09b271498cf41d6d977341038f6380e2699f87ffae55837e9b436c</guid>
+      <description>Modules In Process IBM 4770-001 EP11 Hardware Security Module | IBM View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Review (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">d67d8b73420634173765d8729ea62d67e623b07517624232d48a2d89327061db</guid>
+      <description>Modules In Process Bootloader Module | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Review (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Review (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">373b564041fc17cf104b0d26b669aac90ef59ba8c281437ca9cfdfa3284cef40</guid>
+      <description>Modules In Process Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Review (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: HP Inc. Linux KCAPI FIPS Module | HP Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/17/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">61c27cc4f460656910ca1d734c0dc79ae4d5f3651cd9baef054c4139f2f8b4d0</guid>
+      <description>Modules In Process HP Inc. Linux KCAPI FIPS Module | HP Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/17/2026)</description>
+    </item>    <item>
+      <title>updated: IPv6-mostly Networks: Deployment and Operations Considerations</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-6mops/</link>
       <guid isPermaLink="false">9d2f601929d438b520b91d28fe05a2ac97b2d7910b36728b840c8b1cc1c1ef18</guid>
       <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-v6ops-6mops-16 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>    <item>
@@ -114,96 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
       <guid isPermaLink="false">1d1f5fda203f4484fa6a3599596ab0379a40a057f09c1209569411aace847abc</guid>
       <description>Modules In Process HPE Juniper Networking SRX380 SD-WAN Gateway | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">03ba4bde5432bbddc9749ce3114400d685d0db3f389f91daf8d59160eb3633e5</guid>
-      <description>Modules In Process Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3] | Apple Inc. View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</description>
-    </item>    <item>
-      <title>new: Juniper Networks SRX1K/4K/5K/2300/4300 Services Gateways | Juniper Networks, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">ffa91b10140e0edd378fff688980da9b3d674ebc39ff23674a6e04ab61ef4eb7</guid>
-      <description>Modules In Process Juniper Networks SRX1K/4K/5K/2300/4300 Services Gateways | Juniper Networks, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: FortiWeb 7.6.7 firmware | Fortinet Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">83529d5e9af5cd9de934a43ca2df889aef7fb36a7f9617490f5e63be3aff1b8d</guid>
-      <description>Modules In Process FortiWeb 7.6.7 firmware | Fortinet Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Digipass GO7 | OneSpan View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">b64cb36099c0c9f2ea6e3b5de9bc4052af31a3d41c4e92f388d1da914204f696</guid>
-      <description>Modules In Process Digipass GO7 | OneSpan View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: River Cryptographic Module | Google, LLC. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">1be0a2f831df9780783c94506cd7ebb3e7d71670f002e1c1eb31b9e4cff924e8</guid>
-      <description>Modules In Process River Cryptographic Module | Google, LLC. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">614a28704d4cf573d4232537bebc31c8a3a8df228aa2705cd6a5eb6914bf417e</guid>
-      <description>Modules In Process Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0 | HPE Juniper Networking View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: AP-514, AP-515, AP-534, AP-535, AP-584, AP-585, AP-587, AP-635 and AP-655 Access Points | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Review (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">2fe1576427c27678b3b0610a9b9e97a194e45fae8905c1671d16eca5494dbf74</guid>
-      <description>Modules In Process AP-514, AP-515, AP-534, AP-535, AP-584, AP-585, AP-587, AP-635 and AP-655 Access Points | Hewlett Packard Enterprise View Contacts | FIPS 140-3 | Review (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Pending Review (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">d9015592b2950e7bcbbe95351ea1b586c513ecc9c890fece817246d5c739af98</guid>
-      <description>Modules In Process Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Pending Review (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: HP Inc. Linux KCAPI FIPS Module | HP Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">e25c6c818eb58f53f30f6f8fac99ce8bfbb494d0891271c176bc9abf04fad909</guid>
-      <description>Modules In Process HP Inc. Linux KCAPI FIPS Module | HP Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Android Kernel Cryptographic Module | Google, LLC View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">fff0afdc831b5dee51bfe2068828f707243ada6ff2dbacf2075c64df4e1002d5</guid>
-      <description>Modules In Process Android Kernel Cryptographic Module | Google, LLC View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: FortiWeb-VM 7.6.7 Software | Fortinet Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">aa0bec044203a3aee8ab0952cd1e29ece285dc44db9044f661197ac90385b9bc</guid>
-      <description>Modules In Process FortiWeb-VM 7.6.7 Software | Fortinet Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/16/2026)</description>
-    </item>    <item>
-      <title>updated: Bundle Protocol Security (BPSec) COSE Context</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
-      <guid isPermaLink="false">3d155a540a35186d3d75d7b4a2c3aafbf99e2cef0c9075810614f23bdceafef8</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-dtn-bpsec-cose-22 | 2026-11-20 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Module-Lattice-Based Signatures with Merkle Tree Ladders (MTL-ML-DSA) for DNSSEC with SigTag Extension</title>
-      <link>https://datatracker.ietf.org/doc/draft-hdong-dnsop-ml-dsa-mtl-dnssec-sigtag-ext/</link>
-      <guid isPermaLink="false">2c592896dfe78127e167ae7d983393f9584d9f470c166cc96b49ef2a6a8d8d42</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-hdong-dnsop-ml-dsa-mtl-dnssec-sigtag-ext-02 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: An EAT Profile for Trustworthy Device Assignment</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-rats-eat-da/</link>
-      <guid isPermaLink="false">e8c6270a7976854a8ec4219362a7d062f90ccaac7aa4ece4ab82b928d47939be</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-rats-eat-da-01 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: A Profile for Autonomous System Provider Authorization</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/</link>
-      <guid isPermaLink="false">9dcbf748833b1eb20bb474ce6a7397490a4d51c26be41f0c4f3ce53c852e6682</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-sidrops-aspa-profile-33 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Module-Lattice-Based Signatures with Merkle Tree Ladders (MTL-ML-DSA) for DNSSEC</title>
-      <link>https://datatracker.ietf.org/doc/draft-kaizer-dnsop-ml-dsa-mtl-dnssec/</link>
-      <guid isPermaLink="false">a92ba399212686b56b9f69f6d752992fd3e7b3bc4636cce399b636c80c29b261</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-kaizer-dnsop-ml-dsa-mtl-dnssec-07 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Token Status List (TSL)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-oauth-status-list/</link>
-      <guid isPermaLink="false">129e57934a93d42be15fc06b68c226cb885e76e6a1f25f97fb991bde8a136dca</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-oauth-status-list-22 | 2026-12-15 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: IPv6 Terminology Definitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-only/</link>
-      <guid isPermaLink="false">75819c4ce3e8f054766ddec880e3c6a38d595d319069f07e55788ff3e37b962e</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-v6ops-ipv6-only-10 | 2026-12-16 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
