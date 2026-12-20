@@ -5,6 +5,21 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: Bubble PQC: Object Lifecycle and Composition Rules over Post-Quantum Primitives</title>
+      <link>https://datatracker.ietf.org/doc/draft-av-bubble-pqc/</link>
+      <guid isPermaLink="false">f12a2c7624d16d84997ec3cb1704d0959801257b61e8809028f6b00ad1c382fe</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-av-bubble-pqc-01 | 2026-12-19 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Deprecating Transport Layer Protocol Compression in Secure Shell (SSH)</title>
+      <link>https://datatracker.ietf.org/doc/draft-baeumer-sshm-deprecate-compression/</link>
+      <guid isPermaLink="false">df4f453c110da1c3177a86c84faa6e7979e42fba81d60d24c4e099fad3ec09c8</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-baeumer-sshm-deprecate-compression-00 | 2026-12-20 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts</title>
+      <link>https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/</link>
+      <guid isPermaLink="false">a8aa3145ae0b66b78ba3efce6848bca9d2d38f681b0b835300ca4ebe073dfc55</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jones-detached-ml-dsa-87-migration-receipts-01 | 2026-12-19 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>new: Performance Measurement Using Simple Two-Way Active Measurement Protocol (STAMP) for Segment Routing over the IPv6 (SRv6) Data Plane</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-spring-stamp-srpm-srv6/</link>
       <guid isPermaLink="false">63d5198d7bcd34bd70e2417b45ea9efa99c72dc6ff544f20399a63054a57738a</guid>
@@ -189,21 +204,6 @@
       <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-pq-dnssec-transition/</link>
       <guid isPermaLink="false">e0fe606b36a9deffb3187b67c530613d17b8d53e1225c69292785a32189cfc1f</guid>
       <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jabley-dnsop-pq-dnssec-transition-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Detached ML-DSA-87 Sealing Receipts for Frozen Artifacts</title>
-      <link>https://datatracker.ietf.org/doc/draft-jones-detached-ml-dsa-87-migration-receipts/</link>
-      <guid isPermaLink="false">e117eb5a28914ca8adbf97721e29ad92297406b5fc9bdb36e6ea5f662be7d66d</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jones-detached-ml-dsa-87-migration-receipts-00 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: CCF Profile for COSE Receipts</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
-      <guid isPermaLink="false">376a00e756a6d177cd2e24460e5b9f07dc9d588da3d3fe4724baf623ee0579ae</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-08 | 2026-08-11 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
-      <guid isPermaLink="false">8eab724691d31a2858dda12b64a2f10cc96f240886c3d64fe86e2e74da8854ce</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-14 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
