@@ -5,6 +5,81 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: Hybrid PQ/T Key Encapsulation Mechanism Combining ML-KEM-1024 and P-521</title>
+      <link>https://datatracker.ietf.org/doc/draft-vos-cfrg-mlkem1024-p521/</link>
+      <guid isPermaLink="false">6e3c4d257285c20a88dbe3ee7d610847a39fdda137d2685552fb106d5e0a9e75</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-vos-cfrg-mlkem1024-p521-00 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
+      <guid isPermaLink="false">e90f06cabf77f8271ea72d5a3291a7122119667ed8c278fc028cc13df6b63106</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-6man-enhanced-vpn-vtn-id-24 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
+      <guid isPermaLink="false">4ebeeea73eb8a01c8f3c632cb38a25088746a599e9bf3f1aded4d6d8cf2071ce</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-16 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Compatibility Profile 2026 for OpenPGP Certificates</title>
+      <link>https://datatracker.ietf.org/doc/draft-dkg-openpgp-compat-2026/</link>
+      <guid isPermaLink="false">b041cc74ce988794f4dccb91602e80c7793d96ad16b85df87ef97481124524c3</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-dkg-openpgp-compat-2026-02 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: A YANG Data Model for Resource Public Key Infrastructure (RPKI) to Router Protocol</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-rtr-yang/</link>
+      <guid isPermaLink="false">f7c8f778a918ab35e3d3d940c7fcb6656d0451ee904c4e901394e2d60153a715</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IETF Last Call | draft-ietf-sidrops-rtr-yang-16 | 2027-01-07 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: The Use of the ARIA Cipher Algorithm in IPsec ESP</title>
+      <link>https://datatracker.ietf.org/doc/draft-hong-ipsecme-aria-esp/</link>
+      <guid isPermaLink="false">946e801d8c47ef60dba3cdea0ad765c254c12c7c2409d22096812571efe8561f</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-hong-ipsecme-aria-esp-00 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Post-Quantum Composite Signatures in SSH</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/</link>
+      <guid isPermaLink="false">f9ac254245db2325f8af8f49753361080b883aca5416dc4c2baed81433d6f203</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-ietf-sshm-composite-sigs-04 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: The Hashed Token SASL Mechanism</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-kitten-sasl-ht/</link>
+      <guid isPermaLink="false">2ff00c86ffadfb843a9985024c75a71df0eb3af8549829a87181f01622db21f9</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | WG Last Call | draft-ietf-kitten-sasl-ht-03 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Export of Gigabit Passive Optical Network Encapsulation Method in IP Flow Information Export (IPFIX)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-opsawg-ipfix-gpon-gem/</link>
+      <guid isPermaLink="false">8623da99270df7eadbe5ef839c9a01c3bd0864b38097bf14839b87fde70639a9</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-opsawg-ipfix-gpon-gem-07 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: The Resource Public Key Infrastructure (RPKI) to Router Protocol, Version 2</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-8210bis/</link>
+      <guid isPermaLink="false">049ee2be920c8bc1d12669b6c83b357b61c278f1f0186329dd832302f68cc6e4</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-sidrops-8210bis-32 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: BGP Dissemination of Flow Specification Rules for Tunneled Traffic</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-idr-flowspec-nvo3/</link>
+      <guid isPermaLink="false">f6f169c785fb4ebcd89fbe8a49c2f41475e84c56b35e6401bd8bf8c04068a656</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-idr-flowspec-nvo3-26 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Cassini-3 Secure Enclave | Hewlett Packard Enterprise Development LP | FIPS 140-3 | 12/23/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">7ba66ab3a661460c3da311d0ca53d882aed0f70ded7c2f5e96155440c94f9879</guid>
+      <description>Implementation Under Test Cassini-3 Secure Enclave | Hewlett Packard Enterprise Development LP | FIPS 140-3 | 12/23/2026</description>
+    </item>    <item>
+      <title>removed: CIQ Linux Kernel - Kernel Cryptographic API | Ctrl IQ, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/18/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">07fea6398ed0744300f2b5e336e0c62453bd49b8371b44fa6eb6c8777fee67d6</guid>
+      <description>Modules In Process CIQ Linux Kernel - Kernel Cryptographic API | Ctrl IQ, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/18/2026)</description>
+    </item>    <item>
+      <title>removed: Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Finalization (12/18/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">765eef21aa73d8f74d6d72565986266c7030ce193a9e644852af1634bf7591fe</guid>
+      <description>Modules In Process Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Finalization (12/18/2026)</description>
+    </item>    <item>
+      <title>updated: wolfCrypt | wolfSSL Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">51b4390a99f6b9d2c2e007cca6c4b6ce98e162152091d84414891f1126005cb0</guid>
+      <description>Modules In Process wolfCrypt | wolfSSL Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</description>
+    </item>    <item>
       <title>updated: Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
       <guid isPermaLink="false">4c2a00a072d8ec318b2c183853f59c80f5b572316182f3d720d477ec83ae5afb</guid>
@@ -129,81 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
       <guid isPermaLink="false">adfe6e6af5b6dc872bde7ba975f05ba00e93356bf8ea4df9088658428b566de0</guid>
       <description>Modules In Process Qualcomm® Inline Crypto Engine (UFS) | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (12/21/2026)</description>
-    </item>    <item>
-      <title>updated: AWS-LC 5 Cryptographic Module (static) | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">53a0d7eac56590ee973e328076b9271871939b92a9d612ad334a42d17e5473f9</guid>
-      <description>Modules In Process AWS-LC 5 Cryptographic Module (static) | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
-      <guid isPermaLink="false">327f873c9e0574eec9a4fd30f0f1a1918f2b5c9e05b212c8734a30b2bcc2862a</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-15 | 2026-11-20 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: BGP extensions for SRv6/MPLS Transport Interworking</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-idr-sr-srv6-mpls-transport-iw/</link>
-      <guid isPermaLink="false">523e2a59b524c52b2d483ef3b46f17913fa6a2a6fe32a0dcd240ef4d3e5a33a4</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-idr-sr-srv6-mpls-transport-iw-00 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: A Post-Quantum Profile for Durable Signed Statements in JOSE and COSE</title>
-      <link>https://datatracker.ietf.org/doc/draft-morrison-pq-durable-statements/</link>
-      <guid isPermaLink="false">7ace7da082f15e8eafe78dd4267eeea19ceaa0ef835e10a1b315448fdfe697ef</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-morrison-pq-durable-statements-01 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
-      <guid isPermaLink="false">f3507ae9cc8fd9f5556cfe84a5b34628f402772fd4576e027b9317a1ddaba77c</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-6man-enhanced-vpn-vtn-id-22 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Post-Quantum Composite Signatures in SSH</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-sshm-composite-sigs/</link>
-      <guid isPermaLink="false">7314ffc70ae681bf6848bb11087339f012f6037aeaf7943aa0b4a59f28006eb0</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-ietf-sshm-composite-sigs-03 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: OSPF-GT (Generalized Transport)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-lsr-ospf-transport-instance/</link>
-      <guid isPermaLink="false">798a7d79000293292cf5c65528d34095c8df9ac1419dc495ecc99835c75c7f80</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-lsr-ospf-transport-instance-12 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Post-Quantum Updates to the Bundle Protocol Security (BPSec) COSE Context</title>
-      <link>https://datatracker.ietf.org/doc/draft-sipos-dtn-bpsec-cose-next/</link>
-      <guid isPermaLink="false">e18f251a545eed6bdf0174f58ecdc988a2772a7135374cfc6f934f45b8af3f49</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-sipos-dtn-bpsec-cose-next-00 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Export of Gigabit Passive Optical Network Encapsulation Method in IP Flow Information Export (IPFIX)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-opsawg-ipfix-gpon-gem/</link>
-      <guid isPermaLink="false">3e78c2290c32cb3b6389c430f7af1614dd4d64a19f08fe9b76299f40b8add228</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-opsawg-ipfix-gpon-gem-06 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Using the Well-Known IPv6 Prefix to Represent Non-Globally Reachable IPv4 Addresses</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-nat64-wkp-1918/</link>
-      <guid isPermaLink="false">dba4fc0e9d80578c8c256dd71f0a9480f15204b22128e46fc0b5af603ce4127b</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-v6ops-nat64-wkp-1918-14 | 2026-12-20 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Recommendations for IPv6 Testing of Applications</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-v6ops-ipv6-app-testing/</link>
-      <guid isPermaLink="false">0abcf3101d3c9ee0e40e0f1b19a42e0b30b958eb55f4a36015b1d0a9826a4839</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | RFC Editor | draft-ietf-v6ops-ipv6-app-testing-14 | 2026-12-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Cisco Catalyst SD-WAN Manager Incorrect Use of Privileged APIs Vulnerability</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v</link>
-      <guid isPermaLink="false">1bab49983f01c6b2abab15d18b8945cb442587899807e2d9654851c95992705c</guid>
-      <description>Cisco Known Exploited CVEs KEV | Catalyst SD-WAN Manager | CVE-2026-20122 | added 2026-04-20 | due 2026-04-23 | Follow the vendor advisory</description>
-    </item>    <item>
-      <title>updated: Vulnerabilities in nginx Affecting Cisco Products: November 2026</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s</link>
-      <guid isPermaLink="false">60e204f145315f81cf67ffc78a49fb6c42940811c6fe196194cbac09b9dd6a5b</guid>
-      <description>Cisco PSIRT Advisories SIR High | CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634 | 2026-12-21 21:31:42.0 | revision 1.13 | Follow the Cisco advisory</description>
-    </item>    <item>
-      <title>new: MTC23-P4 | Micron Technology, Inc. | FIPS 140-3 | 12/21/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">6dee7037783928fec017d80ca9026faf946c375bc32a1cd7c1062e17d01c50f4</guid>
-      <description>Implementation Under Test MTC23-P4 | Micron Technology, Inc. | FIPS 140-3 | 12/21/2026</description>
-    </item>    <item>
-      <title>new: GSP4000 Hardware Security Module 8.2.0.0 firmware | Futurex LP | FIPS 140-3 | 12/21/2026</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">bc169537ed49c5300ecde2c915234debd0374d2d3048277f4d9d5f667ec8cd09</guid>
-      <description>Implementation Under Test GSP4000 Hardware Security Module 8.2.0.0 firmware | Futurex LP | FIPS 140-3 | 12/21/2026</description>
     </item>
   </channel>
 </rss>
