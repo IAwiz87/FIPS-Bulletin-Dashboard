@@ -5,6 +5,26 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: AI Agent Identity Certificate (AIC) Extension for X.509 v3</title>
+      <link>https://datatracker.ietf.org/doc/draft-wei-aic-identity-cert/</link>
+      <guid isPermaLink="false">a9d09b4e3928aee9f8b0b8010d0e69a91a7525d6b5b92f21e454674b70a7e5f0</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-wei-aic-identity-cert-03 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: The F_251 Dense Cubic Neural Sponge and Post-Quantum Cryptographic Suite (pqc_neural)</title>
+      <link>https://datatracker.ietf.org/doc/draft-briand-pqc-neural/</link>
+      <guid isPermaLink="false">83e0b9f3f4fa3fb9ca29180d40eafaedbb0d99f4521c56f891a71de8241e8cb2</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-briand-pqc-neural-00 | 2026-12-25 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: AI Agent Identity Certificate (AIC) JSON Web Token Profile</title>
+      <link>https://datatracker.ietf.org/doc/draft-wei-aic-jwt/</link>
+      <guid isPermaLink="false">1b31e634777ca6333fddd1445a816e5c8766fb2b3d0f288625edda9175668ecc</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-wei-aic-jwt-03 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: AI Chip and Semiconductor Security Interfaces: A CBOR and COSE Application Profile for Receiver-Bound Execution Authority and Consequence Receipts</title>
+      <link>https://datatracker.ietf.org/doc/draft-das-ai-chip-semiconductor-sec-cbor/</link>
+      <guid isPermaLink="false">8def1d32b87d6607a13a3048d910ccc1283833ce02fdf86bc1c03cfd5a1d197f</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-das-ai-chip-semiconductor-sec-cbor-00 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>new: Hybrid PQ/T Key Encapsulation Mechanism Combining ML-KEM-1024 and P-521</title>
       <link>https://datatracker.ietf.org/doc/draft-vos-cfrg-mlkem1024-p521/</link>
       <guid isPermaLink="false">6e3c4d257285c20a88dbe3ee7d610847a39fdda137d2685552fb106d5e0a9e75</guid>
@@ -184,26 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
       <guid isPermaLink="false">e5fa4d59fc13991597fa3637c4f60e6a97dbd1bd6fcd2ff70e40801a80020910</guid>
       <description>Modules In Process nShield 5s Hardware Security Module | Entrust Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">89b9fc74469adaa9b24cc61aed726029432382bcdf2bc7d79c250b86b1f22bb0</guid>
-      <description>Modules In Process Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module | Intel Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: Samsung TCG Opal SSC Cryptographic Sub-Chip Evan | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Review (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">a9f752b5227ce71c2691564bd60323b202650d47238f7ea45f7976353032bad1</guid>
-      <description>Modules In Process Samsung TCG Opal SSC Cryptographic Sub-Chip Evan | Samsung Electronics Co., Ltd. View Contacts | FIPS 140-3 | Review (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: FortiGate-VM 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">0099f3480c64f4def5ccb40a966a5e7a65045efaddd827a2e43d80ce4cf23de4</guid>
-      <description>Modules In Process FortiGate-VM 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Review (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: Qualcomm® Inline Crypto Engine (UFS) | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (12/21/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">adfe6e6af5b6dc872bde7ba975f05ba00e93356bf8ea4df9088658428b566de0</guid>
-      <description>Modules In Process Qualcomm® Inline Crypto Engine (UFS) | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (12/21/2026)</description>
     </item>
   </channel>
 </rss>
