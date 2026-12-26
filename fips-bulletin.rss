@@ -5,6 +5,11 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: Verifiable Proof of Environment Attestation Profile</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-rats-vpea/</link>
+      <guid isPermaLink="false">87b32b13894a25f144c80d2b7a9dc0fbb5c80317ac855c989f6349d43d89ef76</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-rats-vpea-01 | 2026-12-26 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>new: AI Agent Identity Certificate (AIC) Extension for X.509 v3</title>
       <link>https://datatracker.ietf.org/doc/draft-wei-aic-identity-cert/</link>
       <guid isPermaLink="false">a9d09b4e3928aee9f8b0b8010d0e69a91a7525d6b5b92f21e454674b70a7e5f0</guid>
@@ -199,11 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
       <guid isPermaLink="false">39a6c9fbef65e3335c9785d2e9a9379685449dff41f8f585c5b69cc20e743660</guid>
       <description>Modules In Process Qualcomm® Pseudo Random Number Generator | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (8/10/2026)</description>
-    </item>    <item>
-      <title>updated: nShield 5s Hardware Security Module | Entrust Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">e5fa4d59fc13991597fa3637c4f60e6a97dbd1bd6fcd2ff70e40801a80020910</guid>
-      <description>Modules In Process nShield 5s Hardware Security Module | Entrust Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
     </item>
   </channel>
 </rss>
