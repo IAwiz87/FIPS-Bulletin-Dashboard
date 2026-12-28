@@ -5,6 +5,21 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>updated: Supporting Post-Quantum Algorithms in DNSSEC with Local Resolver Policy</title>
+      <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-local-signing-algorithm-policy/</link>
+      <guid isPermaLink="false">6951954f65eacdaaf043a76e04910abde6a5d25900ec53638f0f9f03e807806d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jabley-dnsop-local-signing-algorithm-policy-02 | 2026-12-28 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Post-Quantum Migration of JSON Web Key Sets with Nested Keys</title>
+      <link>https://datatracker.ietf.org/doc/draft-martinez-oauth-post-quantum-jwks/</link>
+      <guid isPermaLink="false">9ece1f3f54d73172f2c56639f145bad020628aa44f365a1b9b1eee779386671b</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-martinez-oauth-post-quantum-jwks-00 | 2026-12-27 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: A Transition Plan for Post-Quantum DNSSEC</title>
+      <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-pq-dnssec-transition/</link>
+      <guid isPermaLink="false">7b36720a96e5e432d87259b2a7b264ce3b1e270e4fce67203e2d1a650a597ce0</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-jabley-dnsop-pq-dnssec-transition-01 | 2026-12-28 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>updated: Verifiable Proof of Environment Attestation Profile</title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-rats-vpea/</link>
       <guid isPermaLink="false">87b32b13894a25f144c80d2b7a9dc0fbb5c80317ac855c989f6349d43d89ef76</guid>
@@ -189,21 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
       <guid isPermaLink="false">ad1ffad876ce25b0831928a5d121720dbb3fb6cb751c952ce3d437902de9780d</guid>
       <description>Modules In Process MediaTek CryptoCore v2 | MediaTek Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</description>
-    </item>    <item>
-      <title>updated: FortiOS 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">4e229531be4f3a3fd7298c362d16c3d5f524c035888e526fbe477036b246af5a</guid>
-      <description>Modules In Process FortiOS 7.6 | Fortinet, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: AWS-LC 5 Cryptographic Module (dynamic) | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">b7e6404eab16ef0c0feeb594190bf3d542576398c26a892d23b47f6014bc4f98</guid>
-      <description>Modules In Process AWS-LC 5 Cryptographic Module (dynamic) | Amazon Web Services, Inc. View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>updated: Qualcomm® Pseudo Random Number Generator | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (8/10/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">39a6c9fbef65e3335c9785d2e9a9379685449dff41f8f585c5b69cc20e743660</guid>
-      <description>Modules In Process Qualcomm® Pseudo Random Number Generator | Qualcomm Technologies, Inc. View Contacts | FIPS 140-3 | Review (8/10/2026)</description>
     </item>
   </channel>
 </rss>
