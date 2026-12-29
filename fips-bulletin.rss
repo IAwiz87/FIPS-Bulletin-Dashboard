@@ -5,6 +5,21 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: Concatenated ML-DSA Composite Signature Algorithms for DNSSEC</title>
+      <link>https://datatracker.ietf.org/doc/draft-huque-dnsop-composite-mldsa/</link>
+      <guid isPermaLink="false">eff0a109bd8331683c1db2893145729d6e067e8d0af32bae0257057f28445db6</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-huque-dnsop-composite-mldsa-00 | 2026-12-28 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: OPTIGA TPM SLB 9678 TPM 2.0 FW45.20 | Infineon Technologies AG | FIPS 140-3 | 12/28/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">17bd5c743b155276e8edd08d391d9e8cf1f612b996750cad0d921c8d0dde830e</guid>
+      <description>Implementation Under Test OPTIGA TPM SLB 9678 TPM 2.0 FW45.20 | Infineon Technologies AG | FIPS 140-3 | 12/28/2026</description>
+    </item>    <item>
+      <title>updated: Barco ICMP-XS Cryptographic Module | Barco n.v. View Contacts | FIPS 140-3 | Finalization (12/28/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">4b2dc55a0efb2cb2b95154c2b0cfabacde3bf531c01189b23a7ad629efb4c1de</guid>
+      <description>Modules In Process Barco ICMP-XS Cryptographic Module | Barco n.v. View Contacts | FIPS 140-3 | Finalization (12/28/2026)</description>
+    </item>    <item>
       <title>updated: Supporting Post-Quantum Algorithms in DNSSEC with Local Resolver Policy</title>
       <link>https://datatracker.ietf.org/doc/draft-jabley-dnsop-local-signing-algorithm-policy/</link>
       <guid isPermaLink="false">6951954f65eacdaaf043a76e04910abde6a5d25900ec53638f0f9f03e807806d</guid>
@@ -189,21 +204,6 @@
       <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
       <guid isPermaLink="false">94237b4ec34c8e5a59147d93d2780597fbd22b4695eacab6b2a5be9833e4ba38</guid>
       <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-08 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>removed: MediaTek CryptoCore v2 | MediaTek Inc. | FIPS 140-3 | 4/18/2025</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
-      <guid isPermaLink="false">de330244d1229d8396531cc494fca99648e3e986ebbc596105a9e506e7d7543d</guid>
-      <description>Implementation Under Test MediaTek CryptoCore v2 | MediaTek Inc. | FIPS 140-3 | 4/18/2025</description>
-    </item>    <item>
-      <title>updated: Inline Crypto Engine (ICE) | Intel Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">a901b8ee1bccb4bb551db1bfaf82a97c25b402f0308514543f6decd70ff2d311</guid>
-      <description>Modules In Process Inline Crypto Engine (ICE) | Intel Corporation View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/22/2026)</description>
-    </item>    <item>
-      <title>new: MediaTek CryptoCore v2 | MediaTek Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">ad1ffad876ce25b0831928a5d121720dbb3fb6cb751c952ce3d437902de9780d</guid>
-      <description>Modules In Process MediaTek CryptoCore v2 | MediaTek Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</description>
     </item>
   </channel>
 </rss>
