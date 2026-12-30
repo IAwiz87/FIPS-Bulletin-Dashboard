@@ -5,6 +5,66 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: Using Password-Based Anonymous Entity Authentication in Certificate Management over CMS (CMC)</title>
+      <link>https://datatracker.ietf.org/doc/draft-liu-lamps-cmc-zyhw/</link>
+      <guid isPermaLink="false">5d78b959e4289ee28b6e29eef43f29f27681f58e4f1c75cecddc9deb9006a32f</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-liu-lamps-cmc-zyhw-00 | 2026-12-29 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Cryptographic Bill of Materials (CBOM), T+1 Sub-Ledger Parity, and 72-Hour Offline Custody Continuity for Regulated Systems</title>
+      <link>https://datatracker.ietf.org/doc/draft-alli-cbom-pqc-custody-continuity/</link>
+      <guid isPermaLink="false">8bb4ce83bf69796b0e7ed47623b9cc43ab54af7195f221dadae56e32181cff5c</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-alli-cbom-pqc-custody-continuity-00 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: Export of Gigabit Passive Optical Network Encapsulation Method in IP Flow Information Export (IPFIX)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-opsawg-ipfix-gpon-gem/</link>
+      <guid isPermaLink="false">a920e532ec645f56481b1c6451d692709be005929990e6fc66ea74a1a1d4c5ff</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-opsawg-ipfix-gpon-gem-08 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: INQ74 Sovereign Sentinel HIVE: Post-Quantum Attested Agent Federation and Human-Agent Restraint Envelopes</title>
+      <link>https://datatracker.ietf.org/doc/draft-may-inq74-sovereign-hive/</link>
+      <guid isPermaLink="false">90dbabd0833de0a582eedd1185cbf687e305c27b49437bffb1c19cfea2df500d</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-may-inq74-sovereign-hive-00 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Composite Token Claims</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-cose-composite-claims/</link>
+      <guid isPermaLink="false">0096ca3e3396c74b59558f6b9f96039e395b256242c42b58de9f5acf0ce0485a</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-ietf-cose-composite-claims-00 | 2026-12-29 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Using Password-Based Anonymous Entity Authentication in the Certificate Management Protocol (CMP)</title>
+      <link>https://datatracker.ietf.org/doc/draft-liu-lamps-cmp-zyhw/</link>
+      <guid isPermaLink="false">497329d1410fdd7da2b1177fc658c0eb0339dcbb66204fb48311073887e5a5fc</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-liu-lamps-cmp-zyhw-00 | 2026-12-29 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: A Post-Quantum-Only Profile of IKEv2 with ML-KEM-1024, ML-DSA-87, and Group Key Augmentation</title>
+      <link>https://datatracker.ietf.org/doc/draft-isaakian-ipsecme-ikev2-pqr/</link>
+      <guid isPermaLink="false">76a258f207d8edb194fccd902b861db5bd177610e2184af696843311461bb642</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-isaakian-ipsecme-ikev2-pqr-00 | 2026-12-29 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: SLH-DSA-SHA2-256s and SLH-DSA-SHAKE-256s for COSE</title>
+      <link>https://datatracker.ietf.org/doc/draft-dogru-cose-slh-dsa-256s/</link>
+      <guid isPermaLink="false">6f112bf54743568f5feb54da6ff67b5e8a495763e7e14b6f343f4ed5f6d62a4e</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-dogru-cose-slh-dsa-256s-02 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: RFC 10100: Token Status List (TSL)</title>
+      <link>https://www.rfc-editor.org/info/rfc10100/</link>
+      <guid isPermaLink="false">7d74c1698b317fae988c33c052203ea3342387bbe78e01ab8d247e5a78350e63</guid>
+      <description>IETF RFCs affecting FIPS or Cisco FIPS | Wed, 30 Dec 2026 00:00:00 GMT | This specification defines a status mechanism called Token Status List (TSL), along with data structures and processing rules for representing the status of tokens secured by JSON Object Signing and Encryption (JOSE) or CBOR Object Signing and Encryption (COSE), such as JSON Web Tokens (JWTs), Selective Disclosure JWTs (SD-JWTs), CBOR Web Tokens (CWTs), Selective Disclosure CBOR Web Tokens (SD-CWTs), and ISO mdoc. It also defines an extension point and regi</description>
+    </item>    <item>
+      <title>removed: Phison TCG OPAL SSC Self-Encrypting SSD PS5028 Series | Phison Electronics Corporation | FIPS 140-3 | 8/20/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">8258d36b974a42a84d8c4b00fb14a1669e8f2c169d88bfb22abecba28253174b</guid>
+      <description>Implementation Under Test Phison TCG OPAL SSC Self-Encrypting SSD PS5028 Series | Phison Electronics Corporation | FIPS 140-3 | 8/20/2026</description>
+    </item>    <item>
+      <title>new: Prastaara CX2 | SecureMachines | FIPS 140-3 | 12/29/2026</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
+      <guid isPermaLink="false">3b3ae732eb466d4a27a29b371bff5cb1ccf3d101d9f67b801fce2d7357b21ea4</guid>
+      <description>Implementation Under Test Prastaara CX2 | SecureMachines | FIPS 140-3 | 12/29/2026</description>
+    </item>    <item>
+      <title>new: PS5028-E28 Crypto Sub Chip Security System | Phison Electronics Corporation View Contacts | FIPS 140-3 | Pending Review (12/29/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">e2bab9d4e19fa6c81b607f7b851a22bef62c220212ea9ab86652b12a0e6caaed</guid>
+      <description>Modules In Process PS5028-E28 Crypto Sub Chip Security System | Phison Electronics Corporation View Contacts | FIPS 140-3 | Pending Review (12/29/2026)</description>
+    </item>    <item>
       <title>new: Concatenated ML-DSA Composite Signature Algorithms for DNSSEC</title>
       <link>https://datatracker.ietf.org/doc/draft-huque-dnsop-composite-mldsa/</link>
       <guid isPermaLink="false">eff0a109bd8331683c1db2893145729d6e067e8d0af32bae0257057f28445db6</guid>
@@ -144,66 +204,6 @@
       <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
       <guid isPermaLink="false">8590a32ca2e00dbb014d8a059faf5399bd8c5198099d52e14b036465e13d8d3e</guid>
       <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-dtn-bpsec-cose-23 | 2026-09-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Compatibility Profile 2026 for OpenPGP Certificates</title>
-      <link>https://datatracker.ietf.org/doc/draft-dkg-openpgp-compat-2026/</link>
-      <guid isPermaLink="false">f6db127837384bde2c66d1e55c02e2daa1d8139eba1507b69782e98591728e75</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-dkg-openpgp-compat-2026-01 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Signed Statements and Agreements That Outlive an Algorithm Change in JOSE and COSE</title>
-      <link>https://datatracker.ietf.org/doc/draft-morrison-pq-durable-statements/</link>
-      <guid isPermaLink="false">086ded9ea47b8adcee9fc0abc33e6d8b4a431738eb8a024f38255c96211666da</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-morrison-pq-durable-statements-02 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Deprecation of the IPsec Authentication Header (AH) for OSPFv3 Authentication</title>
-      <link>https://datatracker.ietf.org/doc/draft-acee-lsr-ospfv3-deprecate-ah/</link>
-      <guid isPermaLink="false">59b0d827fbe2583468b12fb3226d624796a3cc80ca91c36101500abf715cd386</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-acee-lsr-ospfv3-deprecate-ah-03 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: ML-KEM and Hybrid Cipher Suites for Messaging Layer Security (MLS)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-mls-pq-ciphersuites/</link>
-      <guid isPermaLink="false">3ea77487c1cd776f4ab3c77d9d49b0202439f3a7c5a38226535aa0905419ed35</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-mls-pq-ciphersuites-09 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
-      <guid isPermaLink="false">73ce142921d5a36a402761be69078b347a30fb78ef60a810698e50016b89163c</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-pce-entropy-label-position-15 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Attacks on the Constrained Application Protocol (CoAP)</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-core-attacks-on-coap/</link>
-      <guid isPermaLink="false">43fa1ea5833070d4a1a3bc0535e167e29c99b5000f276414ce8934c6e0ec00f3</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-core-attacks-on-coap-08 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: PCEP extensions for Distribution of Link-State and TE Information</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-pcep-ls/</link>
-      <guid isPermaLink="false">2d610d01ae9ff7bf0e5a8f5ba863abe8c2e4446fd2cc14236584e802a7523d4f</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-pce-pcep-ls-08 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: A YANG Data Model for Resource Public Key Infrastructure (RPKI) to Router Protocol</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-rtr-yang/</link>
-      <guid isPermaLink="false">369a792564752c1e843b167143c77b34019f9ac109f37164bcc25a438b623a17</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-sidrops-rtr-yang-16 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Separate Transports for IKE and ESP</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-ipsecme-ikev2-reliable-transport/</link>
-      <guid isPermaLink="false">fb828d682a89fde1a232a0fb1f310ea4a14f2fb66d718c6ccc7ff6c9edbf6412</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-ipsecme-ikev2-reliable-transport-10 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: EVPN multi-homing support for L3 services</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-bess-evpn-l3mh-proto/</link>
-      <guid isPermaLink="false">8b467c285dbc80a22f29666a744281cd96aa31350784a79c7f30fbfca9cf06c8</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-bess-evpn-l3mh-proto-03 | 2026-12-22 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: A YANG Data Model for BGP Communities</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-grow-yang-bgp-communities/</link>
-      <guid isPermaLink="false">44a73e88a05150f0addb7b8cba5494f6a9a403d4988c7e98fe3964f4389ff235</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-grow-yang-bgp-communities-11 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: CCF Profile for COSE Receipts</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-scitt-receipts-ccf-profile/</link>
-      <guid isPermaLink="false">94237b4ec34c8e5a59147d93d2780597fbd22b4695eacab6b2a5be9833e4ba38</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-scitt-receipts-ccf-profile-08 | 2026-12-17 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
