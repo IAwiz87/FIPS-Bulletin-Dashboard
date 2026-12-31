@@ -5,6 +5,31 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: A Profile for Mapping Origin Authorizations (MOAs)</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-moa-profile/</link>
+      <guid isPermaLink="false">fe11108e87b8203e42a87f1166b20b211b22a7716b058310c80b93f2b4d8f8a1</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-sidrops-moa-profile-07 | 2026-12-31 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: A YANG Data Model for IPv6 Neighbor Discovery</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-ipv6-neighbor-discovery-yang/</link>
+      <guid isPermaLink="false">82ce163dcc60346d4fc8d9916e14bf6e4128535fb8d4b2ea4d87470408e4d5fa</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | Approved | draft-ietf-6man-ipv6-neighbor-discovery-yang-11 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Stateless Encryption Profile for Enhanced Encapsulating Security Payload (EESP)</title>
+      <link>https://datatracker.ietf.org/doc/draft-xia-ipsecme-eesp-stateless-encryption/</link>
+      <guid isPermaLink="false">0fc101cdf6a99ccc5efd41bffb2dc6b7d92fb1c37b144b28568e2f05f97f27c3</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-xia-ipsecme-eesp-stateless-encryption-04 | 2026-12-30 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>updated: DINAMO NG Hardware Security Module | DINAMO Cyber Security Company View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/30/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">1eaab3e2ca15f7a89b08da946a820b1b8758041002a1f796a7ccc090732570f0</guid>
+      <description>Modules In Process DINAMO NG Hardware Security Module | DINAMO Cyber Security Company View Contacts | FIPS 140-3 | Comment Resolution - Lab (12/30/2026)</description>
+    </item>    <item>
+      <title>updated: AWS Key Management Service HSM | Amazon Web Services, Inc View Contacts | FIPS 140-3 | Review (10/6/2026)</title>
+      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
+      <guid isPermaLink="false">cd805128f261a9462752856f5b80634498f6ce643fb7925bd8d01f33e2be6add</guid>
+      <description>Modules In Process AWS Key Management Service HSM | Amazon Web Services, Inc View Contacts | FIPS 140-3 | Review (10/6/2026)</description>
+    </item>    <item>
       <title>new: Using Password-Based Anonymous Entity Authentication in Certificate Management over CMS (CMC)</title>
       <link>https://datatracker.ietf.org/doc/draft-liu-lamps-cmc-zyhw/</link>
       <guid isPermaLink="false">5d78b959e4289ee28b6e29eef43f29f27681f58e4f1c75cecddc9deb9006a32f</guid>
@@ -179,31 +204,6 @@
       <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/iut-list</link>
       <guid isPermaLink="false">7ba66ab3a661460c3da311d0ca53d882aed0f70ded7c2f5e96155440c94f9879</guid>
       <description>Implementation Under Test Cassini-3 Secure Enclave | Hewlett Packard Enterprise Development LP | FIPS 140-3 | 12/23/2026</description>
-    </item>    <item>
-      <title>removed: CIQ Linux Kernel - Kernel Cryptographic API | Ctrl IQ, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/18/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">07fea6398ed0744300f2b5e336e0c62453bd49b8371b44fa6eb6c8777fee67d6</guid>
-      <description>Modules In Process CIQ Linux Kernel - Kernel Cryptographic API | Ctrl IQ, Inc View Contacts | FIPS 140-3 | Comment Resolution - CMVP (12/18/2026)</description>
-    </item>    <item>
-      <title>removed: Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Finalization (12/18/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">765eef21aa73d8f74d6d72565986266c7030ce193a9e644852af1634bf7591fe</guid>
-      <description>Modules In Process Cisco 8808 Router without MACsec | Cisco Systems, Inc. View Contacts | FIPS 140-3 | Finalization (12/18/2026)</description>
-    </item>    <item>
-      <title>updated: wolfCrypt | wolfSSL Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</title>
-      <link>https://csrc.nist.gov/projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list</link>
-      <guid isPermaLink="false">51b4390a99f6b9d2c2e007cca6c4b6ce98e162152091d84414891f1126005cb0</guid>
-      <description>Modules In Process wolfCrypt | wolfSSL Inc. View Contacts | FIPS 140-3 | Pending Review (12/23/2026)</description>
-    </item>    <item>
-      <title>updated: Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
-      <guid isPermaLink="false">4c2a00a072d8ec318b2c183853f59c80f5b572316182f3d720d477ec83ae5afb</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-6man-enhanced-vpn-vtn-id-23 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Bundle Protocol Security (BPSec) COSE Context</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
-      <guid isPermaLink="false">8590a32ca2e00dbb014d8a059faf5399bd8c5198099d52e14b036465e13d8d3e</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | IESG | draft-ietf-dtn-bpsec-cose-23 | 2026-09-21 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
