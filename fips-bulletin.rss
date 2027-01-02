@@ -5,6 +5,21 @@
     <link>https://iawiz87.github.io/FIPS-Bulletin-Dashboard/</link>
     <description>Weekday FIPS and CMVP source changes. Collection failures are not published as removals.</description>
         <item>
+      <title>new: HPQC-KE/768: Hybrid Post-Quantum Key Establishment for Constrained Broadcast Buses such as CAN FD</title>
+      <link>https://datatracker.ietf.org/doc/draft-gecse-hpqc-ke-768/</link>
+      <guid isPermaLink="false">a4b95fc60e2d27cbf146a34cffa9c6d7c76878dc7acfd3afed2a6821b00b896c</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-gecse-hpqc-ke-768-00 | 2027-01-01 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement with SecP521r1MLKEM1024 for (D)TLS 1.3</title>
+      <link>https://datatracker.ietf.org/doc/draft-rosenberg-tls-secp521r1mlkem1024/</link>
+      <guid isPermaLink="false">849dd337faf3cf6fdf108143198cc537577745423a339a2c06e24146c88e50b9</guid>
+      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-rosenberg-tls-secp521r1mlkem1024-00 | 2027-01-01 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
+      <title>new: OAuth 2.0 Refresh Token and Authorization Expiration</title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-oauth-refresh-token-expiration/</link>
+      <guid isPermaLink="false">9c23005c4d1b3c6104d121b6bd1433d90fe1bbc071b6414a0c0ab211f4b7bb6d</guid>
+      <description>IETF drafts affecting FIPS or Cisco Cisco | draft-ietf-oauth-refresh-token-expiration-04 | 2027-01-02 | Confirm the official IETF document before treating it as a product or FIPS change</description>
+    </item>    <item>
       <title>new: Outerprise: An Evidence Demonstration Profile for Detached Post-Quantum Signature Migration and Reproducible Examination</title>
       <link>https://datatracker.ietf.org/doc/draft-jones-outerprise-pqc-evidence-demonstration/</link>
       <guid isPermaLink="false">acedb662ef02a9ba93d8a5e0ffe3cfaacb69c57dd122fd3b60aec23c9f4b7419</guid>
@@ -189,21 +204,6 @@
       <link>https://datatracker.ietf.org/doc/draft-wei-aic-jwt/</link>
       <guid isPermaLink="false">1b31e634777ca6333fddd1445a816e5c8766fb2b3d0f288625edda9175668ecc</guid>
       <description>IETF drafts affecting FIPS or Cisco FIPS | draft-wei-aic-jwt-03 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: AI Chip and Semiconductor Security Interfaces: A CBOR and COSE Application Profile for Receiver-Bound Execution Authority and Consequence Receipts</title>
-      <link>https://datatracker.ietf.org/doc/draft-das-ai-chip-semiconductor-sec-cbor/</link>
-      <guid isPermaLink="false">8def1d32b87d6607a13a3048d910ccc1283833ce02fdf86bc1c03cfd5a1d197f</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-das-ai-chip-semiconductor-sec-cbor-00 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>new: Hybrid PQ/T Key Encapsulation Mechanism Combining ML-KEM-1024 and P-521</title>
-      <link>https://datatracker.ietf.org/doc/draft-vos-cfrg-mlkem1024-p521/</link>
-      <guid isPermaLink="false">6e3c4d257285c20a88dbe3ee7d610847a39fdda137d2685552fb106d5e0a9e75</guid>
-      <description>IETF drafts affecting FIPS or Cisco FIPS | draft-vos-cfrg-mlkem1024-p521-00 | 2026-12-24 | Confirm the official IETF document before treating it as a product or FIPS change</description>
-    </item>    <item>
-      <title>updated: Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions</title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
-      <guid isPermaLink="false">e90f06cabf77f8271ea72d5a3291a7122119667ed8c278fc028cc13df6b63106</guid>
-      <description>IETF drafts affecting FIPS or Cisco Cisco | IESG | draft-ietf-6man-enhanced-vpn-vtn-id-24 | 2026-12-23 | Confirm the official IETF document before treating it as a product or FIPS change</description>
     </item>
   </channel>
 </rss>
